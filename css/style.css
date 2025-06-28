@@ -538,3 +538,8 @@
   margin-top: 2px;
   padding: 10px;
 }
+
+.scrollable-dropdown {
+  max-height: 250px; /* Adjust height as needed */
+  overflow-y: auto;
+}
