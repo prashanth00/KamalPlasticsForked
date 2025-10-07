@@ -8,29 +8,70 @@ This is a static HTML website for Kamal Plastics, a PVC product manufacturing co
 - **Framework**: Bootstrap 5
 - **Libraries**: jQuery, Owl Carousel, WOW.js, Animate.css, Tempus Dominus
 - **Server**: Python's built-in HTTP server for local development
+- **Typography**: Poppins (modern sans-serif), Maturasc (brand logo)
 
 ## Key Features
+- Modern two-page product architecture for Kamal products
 - Product catalogs for Kamal and Rajal brand products
 - Responsive design with Bootstrap
 - Image carousels for product display
 - Contact form with Google Forms integration
 - Social media integration (Instagram)
+- SEO optimization with JSON-LD schema markup
 
-## Products
-### Kamal Brand Products
-- PVC Junction Boxes (Deep Gold, Deep, Open variants)
-- Fan Boxes (PVC and Metal)
-- Ceiling Plates
-- Electrical Fittings (Elbows, Tees, Bends)
-- Spot Boxes
-- Insulators
+## Products Architecture
 
-### Rajal Brand Products
+### Kamal Products (Modern Two-Page Design)
+**Product Listing Page** (`kamal.html`):
+- Hero section with product category description
+- Category filter tabs (Junction Boxes, Fan Boxes & Ceiling Plates, Electrical Fittings, Spot Boxes & Insulators)
+- Clean product cards showing only: image, product name, "View Details" button
+- Responsive 3-column (desktop) / 2-column (tablet) / 1-column (mobile) grid layout
+
+**Product Detail Page** (`product-detail.html`):
+- Hero section with product image and basic info (name, colors, HSN code, MRP)
+- Technical specifications grid
+- WhatsApp inquiry integration (9789096669)
+- Download brochure button
+- Related products carousel
+- Breadcrumb navigation
+- JSON-LD Product Schema for SEO
+
+**Product Data** (`js/products-data.js`):
+- 29 Kamal products with complete specifications
+- Helper functions: `getProductBySlug()`, `getProductsByCategory()`, `getRelatedProducts()`, `getCategories()`
+- URL pattern: `/product-detail.html?product={slug}`
+
+### Kamal Brand Product Categories
+- **Junction Boxes**: Deep Gold (3mm), Deep (2mm), Open variants
+- **Fan Boxes & Ceiling Plates**: PVC Fan Boxes (110mm, 120mm), Metal Fan Boxes, Ceiling Plates
+- **Electrical Fittings**: PVC Elbows, Tees, Bends (ISI & FRLS variants)
+- **Spot Boxes & Insulators**: Spot Boxes, Wooden Reel Insulators
+
+### Rajal Brand Products (Legacy Design)
 - Junction Boxes (Open and Deep variants)
 - Fan Boxes
 - Ceiling Plates
 - PVC Bends
 - Spot Boxes
+
+## Design System
+### Color Palette
+- **Primary**: #7a2f0f (Brand brown)
+- **Light**: #eff5ff (Background tint)
+- **Dark**: #1b2c51 (Text/headings)
+- **Secondary**: #6c757d (Muted elements)
+- **Accent**: #0d6efd (Bootstrap primary for CTAs)
+
+### Typography
+- **Headings**: Poppins, 600-700 weight
+- **Body**: Poppins, 400 weight
+- **Logo**: Maturasc font family
+
+### Spacing
+- **Section padding**: 80-100px vertical
+- **Card spacing**: 30px gap between cards
+- **Consistent margins**: 20-30px for content blocks
 
 ## Technical Setup
 - **Port**: 5000 (frontend)
@@ -38,6 +79,14 @@ This is a static HTML website for Kamal Plastics, a PVC product manufacturing co
 - **Cache Control**: Disabled for development
 
 ## Recent Changes
+### October 2025
+- **Kamal Products Redesign**: Implemented modern two-page architecture
+  - Created minimal product listing page with category filtering
+  - Built comprehensive product detail pages with full specifications
+  - Added 29 products with complete data structure in `js/products-data.js`
+  - Implemented dynamic routing and product rendering
+  - Added JSON-LD schema for SEO optimization
+  - Integrated WhatsApp inquiry and brochure download features
 - Initial import from GitHub (October 2025)
 - Added Python HTTP server for local development
 - Configured for Replit environment
@@ -46,18 +95,32 @@ This is a static HTML website for Kamal Plastics, a PVC product manufacturing co
 ## Directory Structure
 ```
 /
-├── index.html          # Homepage
-├── about.html          # About page
-├── kamal.html          # Kamal products catalog
-├── rajal.html          # Rajal products catalog
-├── contact.html        # Contact page
-├── our-packaging.html  # Packaging information
-├── css/                # Stylesheets
-├── js/                 # JavaScript files
-├── img/                # Product images and assets
-├── lib/                # Third-party libraries
-└── server.py           # Development server
+├── index.html              # Homepage
+├── about.html              # About page
+├── kamal.html              # Kamal products listing (modern design)
+├── product-detail.html     # Individual product detail page
+├── rajal.html              # Rajal products catalog
+├── contact.html            # Contact page
+├── our-packaging.html      # Packaging information
+├── css/
+│   ├── bootstrap.min.css   # Bootstrap framework
+│   └── style.css           # Custom styles
+├── js/
+│   ├── products-data.js    # Product database & helper functions
+│   └── main.js             # Site-wide JavaScript
+├── img/
+│   └── kamal/              # Kamal product images by category
+├── lib/                    # Third-party libraries
+└── server.py               # Development server
 ```
 
 ## Development
 The website runs on a simple Python HTTP server that serves static files with cache control disabled to ensure changes are immediately visible during development.
+
+## SEO Optimization
+- Proper H1/H2 heading hierarchy
+- Descriptive meta tags (title, description, keywords)
+- Alt text for all product images
+- JSON-LD Product Schema on detail pages
+- Clean URL structure with product slugs
+- Responsive meta viewport tags
