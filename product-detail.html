@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title id="page-title">Product Details | Kamal Plastics</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta id="meta-description" content="Explore product details from Kamal Plastics" name="description" />
+    <meta id="meta-keywords" content="PVC products, Kamal Plastics" name="keywords" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="img/favicon.png" />
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@400;500&family=Roboto:wght@500;700;900&display=swap" rel="stylesheet" />
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet" />
+
+    <!-- JSON-LD Schema will be inserted here -->
+    <script type="application/ld+json" id="product-schema"></script>
+
+    <style>
+      :root {
+        --primary: #7a2f0f;
+        --light: #eff5ff;
+        --dark: #1b2c51;
+      }
+
+      body {
+        font-family: 'Poppins', sans-serif;
+        line-height: 1.7;
+        font-size: 16px;
+      }
+
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Poppins', sans-serif;
+        font-weight: 600;
+      }
+
+      .breadcrumb-section {
+        background: var(--light);
+        padding: 1.5rem 0;
+      }
+
+      .breadcrumb {
+        background: none;
+        margin: 0;
+      }
+
+      .breadcrumb-item a {
+        color: var(--dark);
+        text-decoration: none;
+      }
+
+      .breadcrumb-item.active {
+        color: var(--primary);
+      }
+
+      .product-hero {
+        padding: 80px 0;
+        background: white;
+      }
+
+      .product-image-container {
+        position: relative;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        background: #f8f9fa;
+      }
+
+      .product-image-container img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      .product-info-panel {
+        background: white;
+        padding: 2rem;
+        border-radius: 20px;
+        box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+      }
+
+      .product-info-panel h1 {
+        font-size: 2.5rem;
+        color: var(--dark);
+        margin-bottom: 2rem;
+        line-height: 1.3;
+      }
+
+      .product-info-item {
+        display: flex;
+        padding: 1rem 0;
+        border-bottom: 1px solid #e9ecef;
+      }
+
+      .product-info-item:last-child {
+        border-bottom: none;
+      }
+
+      .product-info-label {
+        font-weight: 600;
+        color: var(--dark);
+        min-width: 140px;
+        font-size: 1rem;
+      }
+
+      .product-info-value {
+        color: #555;
+        font-size: 1rem;
+      }
+
+      .product-price {
+        font-size: 2rem;
+        font-weight: 700;
+        color: var(--primary);
+        margin: 1.5rem 0;
+      }
+
+      .product-price small {
+        font-size: 1rem;
+        font-weight: 400;
+        color: #666;
+      }
+
+      .action-buttons {
+        display: flex;
+        gap: 1rem;
+        margin: 2rem 0;
+        flex-wrap: wrap;
+      }
+
+      .btn-primary-action {
+        background: var(--primary);
+        color: white;
+        border: 2px solid var(--primary);
+        padding: 14px 32px;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+      }
+
+      .btn-primary-action:hover {
+        background: transparent;
+        color: var(--primary);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(122, 47, 15, 0.2);
+      }
+
+      .btn-secondary-action {
+        background: #25D366;
+        color: white;
+        border: 2px solid #25D366;
+        padding: 14px 32px;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+      }
+
+      .btn-secondary-action:hover {
+        background: #1fa855;
+        border-color: #1fa855;
+        color: white;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(37, 211, 102, 0.3);
+      }
+
+      .microcopy {
+        font-size: 0.9rem;
+        color: #666;
+        font-style: italic;
+        margin-top: 1rem;
+      }
+
+      .specs-section {
+        padding: 80px 0;
+        background: var(--light);
+      }
+
+      .section-title {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: var(--dark);
+        margin-bottom: 3rem;
+        text-align: center;
+      }
+
+      .specs-grid {
+        background: white;
+        border-radius: 20px;
+        padding: 2.5rem;
+        box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+      }
+
+      .spec-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+        padding: 1.5rem 0;
+        border-bottom: 1px solid #e9ecef;
+      }
+
+      .spec-row:last-child {
+        border-bottom: none;
+      }
+
+      .spec-item {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .spec-label {
+        font-weight: 600;
+        color: var(--dark);
+        margin-bottom: 0.5rem;
+        font-size: 0.95rem;
+      }
+
+      .spec-value {
+        color: #555;
+        font-size: 1rem;
+      }
+
+      .related-products-section {
+        padding: 80px 0;
+        background: white;
+      }
+
+      .related-product-card {
+        background: white;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+        transition: all 0.4s ease;
+        height: 100%;
+      }
+
+      .related-product-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+      }
+
+      .related-product-image {
+        height: 200px;
+        overflow: hidden;
+        background: #f8f9fa;
+      }
+
+      .related-product-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+      }
+
+      .related-product-card:hover .related-product-image img {
+        transform: scale(1.1);
+      }
+
+      .related-product-body {
+        padding: 1.5rem;
+        text-align: center;
+      }
+
+      .related-product-title {
+        font-size: 1rem;
+        font-weight: 600;
+        color: var(--dark);
+        margin-bottom: 1rem;
+        min-height: 45px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .btn-view-related {
+        background: var(--primary);
+        color: white;
+        border: 2px solid var(--primary);
+        padding: 10px 24px;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-block;
+      }
+
+      .btn-view-related:hover {
+        background: transparent;
+        color: var(--primary);
+      }
+
+      @media (max-width: 768px) {
+        .product-info-panel h1 {
+          font-size: 2rem;
+        }
+        .spec-row {
+          grid-template-columns: 1fr;
+          gap: 1rem;
+        }
+        .action-buttons {
+          flex-direction: column;
+        }
+        .btn-primary-action,
+        .btn-secondary-action {
+          width: 100%;
+          justify-content: center;
+        }
+      }
+
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      .animate-fade-in {
+        animation: fadeIn 0.6s ease;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+      <div class="spinner-grow text-primary" style="width: 3rem; height: 3rem" role="status">
+        <span class="sr-only">Loading...</span>
+      </div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Topbar Start -->
+    <div class="container-fluid bg-light p-0 wow fadeIn" data-wow-delay="0.1s">
+      <div class="row gx-0 d-none d-lg-flex">
+        <div class="col-lg-7 px-5 text-start">
+          <div class="h-100 d-inline-flex align-items-center py-3 me-4">
+            <small class="fa fa-map-marker-alt text-primary me-2"></small>
+            <small>No.14 Mohammed Nabi Street, Roshanai, Tindivanam</small>
+          </div>
+          <div class="h-100 d-inline-flex align-items-center py-3">
+            <small class="far fa-clock text-primary me-2"></small>
+            <small>Mon - Sat : 09.00 AM - 09.00 PM</small>
+          </div>
+        </div>
+        <div class="col-lg-5 px-5 text-end">
+          <div class="h-100 d-inline-flex align-items-center py-3 me-4 gap-1">
+            <small class="fa fa-phone-alt text-primary me-2"></small>
+            <small>+91 9443397250,</small>
+            <small>+91 9486387322</small>
+          </div>
+          <div class="h-100 d-inline-flex align-items-center">
+            <a class="btn btn-sm-square rounded-circle bg-white text-primary me-1" href="" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+            <a class="btn btn-sm-square rounded-circle bg-white text-primary me-0" href="https://www.instagram.com/kamalplastics89?igsh=MW50ZTQ2dDFyY3c2aw==" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Topbar End -->
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top p-0 wow fadeIn" data-wow-delay="0.1s">
+      <a href="index.html" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
+        <h1 class="m-0 text-primary" style="font-family: 'Maturasc'">Kamal Plastics</h1>
+      </a>
+      <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarCollapse">
+        <div class="navbar-nav ms-auto p-4 p-lg-0">
+          <a href="index.html" class="nav-item nav-link">Home</a>
+          <a href="about.html" class="nav-item nav-link">About</a>
+          <a href="our-packaging.html" class="nav-item nav-link">Our Packaging</a>
+          <a href="kamal.html" class="nav-item nav-link active">Kamal Products</a>
+          <a href="rajal.html" class="nav-item nav-link">Rajal Products</a>
+          <a href="contact.html" class="nav-item nav-link">Contact</a>
+        </div>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeSKB7B2Lvc7a577Nlz-rfI_l7yeyjWPbGz5FJZBDuNsEQEiQ/viewform" target="_blank" rel="noopener noreferrer" class="btn btn-primary rounded-0 py-4 px-lg-5 d-none d-lg-block">Get Quote<i class="fa fa-arrow-right ms-3"></i></a>
+      </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Breadcrumb Start -->
+    <div class="breadcrumb-section">
+      <div class="container">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb mb-0">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item"><a href="kamal.html">Kamal Products</a></li>
+            <li class="breadcrumb-item active" id="breadcrumb-product" aria-current="page">Product</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+    <!-- Breadcrumb End -->
+
+    <!-- Product Hero Section Start -->
+    <div class="product-hero">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6">
+            <div class="product-image-container animate-fade-in">
+              <img id="product-image" src="" alt="" />
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="product-info-panel animate-fade-in">
+              <h1 id="product-name"></h1>
+              
+              <div class="product-price">
+                ₹<span id="product-mrp"></span> <small>+ GST</small>
+              </div>
+
+              <div id="product-info-items">
+                <!-- Product info will be loaded here -->
+              </div>
+
+              <div class="action-buttons">
+                <a href="#" id="whatsapp-btn" class="btn-secondary-action" target="_blank" rel="noopener noreferrer" aria-label="Contact via WhatsApp">
+                  <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+                <a href="#" id="brochure-btn" class="btn-primary-action" aria-label="Download product brochure">
+                  <i class="fas fa-download"></i> Download Brochure
+                </a>
+              </div>
+
+              <p class="microcopy">Bulk orders & custom requests welcome. Contact us for special pricing.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Product Hero Section End -->
+
+    <!-- Technical Specifications Section Start -->
+    <div class="specs-section">
+      <div class="container">
+        <h2 class="section-title">Technical Specifications</h2>
+        <div class="specs-grid" id="specs-container">
+          <!-- Specs will be loaded here -->
+        </div>
+      </div>
+    </div>
+    <!-- Technical Specifications Section End -->
+
+    <!-- Related Products Section Start -->
+    <div class="related-products-section">
+      <div class="container">
+        <h2 class="section-title">Related Products</h2>
+        <div class="row g-4" id="related-products-container">
+          <!-- Related products will be loaded here -->
+        </div>
+      </div>
+    </div>
+    <!-- Related Products Section End -->
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-light footer mt-5 pt-5 wow fadeIn" data-wow-delay="0.1s">
+      <div class="container py-5">
+        <div class="row g-5">
+          <div class="col-lg-3 col-md-6">
+            <h5 class="text-light mb-4">Address</h5>
+            <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>No.14 Mohammed Nabi Street, Roshanai, Tindivanam</p>
+            <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+91 9443397250, +91 9486387322</p>
+            <p class="mb-2"><i class="fa fa-envelope me-3"></i><a href="mailto:kamalplastic1989@gmail.com" class="text-white">kamalplastic1989@gmail.com</a></p>
+            <div class="d-flex pt-2">
+              <a class="btn btn-outline-light btn-social rounded-circle" href="https://www.instagram.com/kamalplastics89?igsh=MW50ZTQ2dDFyY3c2aw==" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+              <a class="btn btn-outline-light btn-social rounded-circle" href=""><i class="fab fa-facebook-f"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h5 class="text-light mb-4">Brands</h5>
+            <a class="btn btn-link" href="kamal.html">Kamal Products</a>
+            <a class="btn btn-link" href="rajal.html">Rajal Products</a>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h5 class="text-light mb-4">Quick Links</h5>
+            <a class="btn btn-link" href="about.html">About Us</a>
+            <a class="btn btn-link" href="our-packaging.html">Our Packaging</a>
+            <a class="btn btn-link" href="kamal.html">Kamal Products</a>
+            <a class="btn btn-link" href="rajal.html">Rajal Products</a>
+            <a class="btn btn-link" href="contact.html">Contact</a>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h3 class="text-light mb-4" style="font-family: 'Maturasc'">Kamal Plastics</h3>
+            <p>Dedicated to delivering high-quality PVC wiring solutions, we foster sustainability and lasting partnerships. Our mission is to enhance connectivity and well-being, empowering communities through top-notch pipes and junctions.</p>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="copyright">
+          <div class="row">
+            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">&copy; <a class="border-bottom" href="#">kamalplastics.com</a>, All Right Reserved.</div>
+            <div class="col-md-6 text-center text-md-end">Designed By <a class="border-bottom" href="">DigiVerza</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+
+    <!-- Products Data -->
+    <script src="js/products-data.js"></script>
+
+    <!-- Product Detail Script -->
+    <script>
+      // Get product slug from URL
+      const urlParams = new URLSearchParams(window.location.search);
+      const productSlug = urlParams.get('product');
+
+      if (!productSlug) {
+        window.location.href = 'kamal.html';
+      }
+
+      // Get product data
+      const product = getProductBySlug(productSlug);
+
+      if (!product) {
+        window.location.href = 'kamal.html';
+      }
+
+      // Update page title and meta tags
+      document.getElementById('page-title').textContent = `${product.name} | Kamal Plastics`;
+      document.getElementById('meta-description').setAttribute('content', 
+        `Explore ${product.name} with ${product.color} colors. HSN ${product.hsn}. MRP ₹${product.mrp} + GST. Download brochure or WhatsApp us for bulk/custom orders.`
+      );
+      document.getElementById('meta-keywords').setAttribute('content', 
+        `${product.name}, ${product.category}, HSN ${product.hsn}, Kamal Plastics, PVC products`
+      );
+
+      // Update breadcrumb
+      document.getElementById('breadcrumb-product').textContent = product.name;
+
+      // Update product image
+      document.getElementById('product-image').src = product.thumbnail;
+      document.getElementById('product-image').alt = product.name;
+
+      // Update product name
+      document.getElementById('product-name').textContent = product.name;
+
+      // Update product price
+      document.getElementById('product-mrp').textContent = product.mrp;
+
+      // Update product info
+      const infoContainer = document.getElementById('product-info-items');
+      infoContainer.innerHTML = `
+        <div class="product-info-item">
+          <div class="product-info-label">Color:</div>
+          <div class="product-info-value">${product.color}</div>
+        </div>
+        <div class="product-info-item">
+          <div class="product-info-label">HSN Code:</div>
+          <div class="product-info-value">${product.hsn}</div>
+        </div>
+        <div class="product-info-item">
+          <div class="product-info-label">Category:</div>
+          <div class="product-info-value">${product.category}</div>
+        </div>
+      `;
+
+      // WhatsApp button
+      const whatsappNumber = '919443397250';
+      const whatsappMessage = `Hi Kamal Plastics, I'm interested in ${product.name}. HSN: ${product.hsn}. Please share details.`;
+      const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+      document.getElementById('whatsapp-btn').href = whatsappUrl;
+
+      // Brochure button - redirect to quote form for now
+      document.getElementById('brochure-btn').href = 'https://docs.google.com/forms/d/e/1FAIpQLSeSKB7B2Lvc7a577Nlz-rfI_l7yeyjWPbGz5FJZBDuNsEQEiQ/viewform';
+
+      // Render specifications
+      const specsContainer = document.getElementById('specs-container');
+      const specsArray = Object.entries(product.specs);
+      let specsHTML = '';
+      
+      for (let i = 0; i < specsArray.length; i += 2) {
+        specsHTML += '<div class="spec-row">';
+        
+        // First item
+        if (specsArray[i]) {
+          specsHTML += `
+            <div class="spec-item">
+              <div class="spec-label">${specsArray[i][0]}</div>
+              <div class="spec-value">${specsArray[i][1]}</div>
+            </div>
+          `;
+        }
+        
+        // Second item (if exists)
+        if (specsArray[i + 1]) {
+          specsHTML += `
+            <div class="spec-item">
+              <div class="spec-label">${specsArray[i + 1][0]}</div>
+              <div class="spec-value">${specsArray[i + 1][1]}</div>
+            </div>
+          `;
+        }
+        
+        specsHTML += '</div>';
+      }
+      
+      specsContainer.innerHTML = specsHTML;
+
+      // Render related products
+      const relatedProducts = getRelatedProducts(product.id, 4);
+      const relatedContainer = document.getElementById('related-products-container');
+      
+      relatedContainer.innerHTML = relatedProducts.map(relatedProduct => `
+        <div class="col-lg-3 col-md-6">
+          <div class="related-product-card">
+            <div class="related-product-image">
+              <img src="${relatedProduct.thumbnail}" alt="${relatedProduct.name}" loading="lazy">
+            </div>
+            <div class="related-product-body">
+              <h5 class="related-product-title">${relatedProduct.name}</h5>
+              <a href="product-detail.html?product=${relatedProduct.slug}" class="btn-view-related" aria-label="View details for ${relatedProduct.name}">
+                View Details
+              </a>
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      // Add JSON-LD Schema
+      const schema = {
+        "@context": "https://schema.org/",
+        "@type": "Product",
+        "name": product.name,
+        "image": product.thumbnail,
+        "description": `${product.name} - ${product.color}`,
+        "brand": {
+          "@type": "Brand",
+          "name": "Kamal Plastics"
+        },
+        "sku": product.hsn,
+        "color": product.color,
+        "offers": {
+          "@type": "Offer",
+          "url": window.location.href,
+          "priceCurrency": "INR",
+          "price": product.mrp,
+          "availability": "https://schema.org/InStock",
+          "seller": {
+            "@type": "Organization",
+            "name": "Kamal Plastics"
+          }
+        }
+      };
+
+      document.getElementById('product-schema').textContent = JSON.stringify(schema);
+    </script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
