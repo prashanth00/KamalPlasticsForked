@@ -1,0 +1,149 @@
+Role: You are a world-class Prompt Engineer and UI/UX Designer.
+
+Task: Redesign the Kamal Products section of https://kamalplastics.com/  
+Do not change the brand color palette. Maintain clean, modern, responsive design with improved layout, typography, and spacing.  
+The goal is to have two connected pages: a product listing page and an individual product detail page.
+
+--------------------------------------------
+PAGE 1: Kamal Products Listing Page
+--------------------------------------------
+
+Purpose:
+Show all Kamal products in a clean, modern grid layout. Each card should display minimal information with a clear “View Details” button. All detailed content should appear only on the product detail page.
+
+Structure:
+
+1. Hero Section
+   - Full-width banner with background image of factory or macro product photo.
+   - Heading: “Kamal Products”
+   - Subheading: “Engineered plastics for durability, precision, and performance.”
+   - Optional CTA: “Request a Quote” (use brand accent color).
+
+2. Product Category Tabs (optional)
+   - Tabs for Injection Molded, Packaging, Custom Components, Industrial Solutions.
+   - Active tab highlighted in brand color.
+
+3. Product Grid
+   - 3-column on desktop, 2 on tablet, 1 on mobile.
+   - Each card includes:
+       • Product Image
+       • Product Name (single line)
+       • Button: “View Details”
+   - Remove color, HSN code, MRP, and description from the card.
+   - On hover: subtle shadow + image zoom effect.
+   - Clicking “View Details” navigates to the product’s individual page (/products/kamal/{slug}).
+
+4. Pagination or “Load More” button at the bottom.
+
+5. Maintain sticky navigation and consistent section spacing (80–100px).
+6. Optimize for SEO: alt tags, H1 for page title, H2 for categories.
+
+--------------------------------------------
+PAGE 2: Kamal Product Detail Page
+--------------------------------------------
+
+URL pattern: /products/kamal/{slug}
+
+Structure:
+
+1. Product Hero Section
+   - Left side: main product image or image carousel.
+   - Right side: information panel with the following fields:
+       • Name (H1)
+       • Color
+       • HSN Code
+       • MRP
+   - Buttons:
+       • “Download Brochure” (primary)
+       • “WhatsApp” (secondary)
+   - Microcopy below buttons: “Bulk orders & custom requests welcome.”
+
+   WhatsApp Button URL format:
+   https://wa.me/<YOUR_NUMBER>?text=Hi%20Kamal%20Plastics,%20I'm%20interested%20in%20{ProductName}.%20HSN:%20{HSN}.%20Please%20share%20details.
+
+   Brochure Button:
+   - If file exists, direct PDF download.
+   - If not, show form modal (Name, Email, Phone) → on submit, auto-download + show thank you message.
+
+2. Technical Specifications Section
+   - Title: “Technical Specifications”
+   - Two-column layout (mobile stacks into one column).
+   - Example fields: Material, Dimensions, Weight, Tolerance, Temperature Range, Finish, Compliance, Packaging, MOQ, Lead Time, Notes.
+
+3. Related Products Section (above footer)
+   - Title: “Related Products”
+   - Auto-display 4 related products by category.
+   - Each card: Image + Product Name + “View Details” button.
+
+4. Footer remains consistent with the rest of the site.
+
+--------------------------------------------
+DESIGN & TYPOGRAPHY
+--------------------------------------------
+
+• Use existing Kamal Plastics brand colors.
+• Use modern sans-serif font (Poppins / Inter).
+• Headings: Semi-bold.
+• Body: 16–18px, high readability, ample line spacing.
+• Buttons: Rounded corners, smooth hover transitions.
+• Section padding: 80–100px.
+• Ensure full responsiveness across devices.
+
+--------------------------------------------
+SEO & ACCESSIBILITY
+--------------------------------------------
+
+• H1 = Product Name
+• Meta Title = “{Product Name} | Kamal Plastics”
+• Meta Description = “Explore {Product Name} with {key spec}. HSN {HSN}. MRP ₹{MRP}. Download brochure or WhatsApp us for bulk/custom orders.”
+• Add JSON-LD Product Schema with fields: name, image, brand (“Kamal Plastics”), sku (HSN), color, price, availability, URL.
+• All buttons must have descriptive aria-labels (e.g., “Download {Product Name} brochure”).
+
+--------------------------------------------
+ANIMATIONS & INTERACTIONS
+--------------------------------------------
+
+• Fade-up sections on scroll.
+• Hover elevation on product cards and buttons.
+• Smooth transition between list and detail pages.
+• Lazy-load product images for better performance.
+
+--------------------------------------------
+DATA STRUCTURE EXAMPLE
+--------------------------------------------
+
+{
+  "id": "uuid",
+  "slug": "product-name",
+  "name": "Product Name",
+  "thumbnail": "/images/products/name-thumb.jpg",
+  "gallery": ["/images/products/name-1.jpg", "/images/products/name-2.jpg"],
+  "color": "Blue",
+  "hsn": "3926",
+  "mrp": "1299",
+  "brochure_url": "/docs/brochures/product-name.pdf",
+  "category": "Injection Molded",
+  "specs": {
+    "Material": "PP / ABS",
+    "Dimensions": "120 x 80 x 30 mm",
+    "Weight": "140 g",
+    "Tolerance": "±0.2 mm",
+    "Temperature Range": "-10°C to 60°C",
+    "Finish": "Matte",
+    "Compliance": "RoHS",
+    "Packaging": "Box of 20",
+    "MOQ": "200 units",
+    "Lead Time": "10–14 days"
+  }
+}
+
+--------------------------------------------
+ACCEPTANCE CRITERIA
+--------------------------------------------
+
+✅ Product cards show only image + name + “View Details”  
+✅ Clicking “View Details” opens a full product detail page  
+✅ Product detail page displays: Name, Color, HSN Code, MRP, Download Brochure, WhatsApp button, Technical Specifications, Related Products  
+✅ Consistent color palette, typography, and spacing  
+✅ Fully responsive and SEO optimized  
+✅ Smooth animations and user-friendly flow

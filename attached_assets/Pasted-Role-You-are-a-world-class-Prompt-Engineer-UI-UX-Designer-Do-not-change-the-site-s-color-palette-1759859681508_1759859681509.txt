@@ -1,0 +1,245 @@
+Role: You are a world-class Prompt Engineer & UI/UX Designer.
+Do not change the site’s color palette. Improve hierarchy, spacing, and readability. Keep everything responsive and SEO-friendly.
+
+Part A — Kamal Products Listing Page
+
+Goal: Clean, scannable product grid with minimal info and a clear View Details action. All detailed info moves to the product detail page.
+
+1) Header / Intro (optional)
+
+Title: Kamal Products
+
+Subtext: “Engineered plastics for durability, precision, and performance.”
+
+2) Category Filter (optional)
+
+Horizontal filter/tabs (e.g., Injection Molded, Packaging, Custom Components, Industrial Solutions).
+
+Active tab uses existing accent color.
+
+3) Product Grid (3-column desktop, 2 tablet, 1 mobile)
+
+Card contents (minimal):
+
+Product image
+
+Product name (single line, truncate if long)
+
+Button: View Details (primary)
+
+Remove: color, HSN, MRP, long descriptions from the card.
+
+Hover: subtle lift + shadow; image zoom 1.03.
+
+4) Pagination or “Load More”
+
+Keep it simple; infinite load or numbered pagination.
+
+5) Global
+
+Sticky top nav; consistent spacing (section padding 80–100px).
+
+Alt tags on images; semantic headings (H1 page title, H2 category names).
+
+Part B — Product Detail Page (Template)
+
+URL Pattern:
+/products/kamal/{slug} (slug = kebab-case of product name)
+
+Page Sections (top to bottom):
+
+1) Product Hero
+
+Left: Primary product image (optional carousel if multiple images)
+
+Right: Info panel with:
+
+Name (H1)
+
+Color (text)
+
+HSN Code (text)
+
+MRP (text; format ₹X,XXX incl/excl tax note if relevant)
+
+Primary CTAs (side-by-side):
+
+Download Brochure (button)
+
+WhatsApp (button)
+
+Microcopy under CTAs (small): “Bulk orders & custom requests welcome.”
+
+WhatsApp button spec:
+
+Link format: https://wa.me/<YOUR_NUMBER>?text=Hi%20Kamal%20Plastics,%20I%27m%20interested%20in%20{ProductName}.%20HSN:%20{HSN}.%20Please%20share%20details.
+
+Append UTM: &utm_source=website&utm_medium=product_detail&utm_campaign=wa_cta
+
+Download Brochure button spec:
+
+If brochure exists, download PDF directly.
+
+If gated, open modal: Name, Email, Phone → on submit, auto-download + show confirmation.
+
+Track clicks as analytics events.
+
+2) Technical Specifications
+
+Section title: Technical Specifications (H2)
+
+Layout: 2-column key-value table (mobile stacks to 1 column)
+
+Fields (examples; editable): Material, Dimensions, Weight, Tolerance, Temperature Range, Finish, Compliance/Certifications, Packaging, MOQ, Lead Time, Notes.
+
+3) Optional Tabs/Accordion (if content is long)
+
+Tabs: Specifications | Applications | Care & Handling | Downloads (brochure) | FAQ
+
+Keep animation subtle; maintain brand colors.
+
+4) Related Products (above footer)
+
+Title: Related Products
+
+Logic: Match by category first; fallback to color or material tag. Exclude current product.
+
+Grid: 4 items desktop, 2 tablet, 1 mobile
+
+Card contents: Image, Name, View Details button
+
+5) SEO & Schema
+
+H1: Product Name
+
+Meta title: “{Product Name} | Kamal Products”
+
+Meta description: “Explore {Product Name} with {key spec}. HSN {HSN}. MRP ₹{MRP}. Download brochure or WhatsApp us for bulk/custom orders.”
+
+JSON-LD (Product) include: name, image, brand (“Kamal Plastics”), sku (use HSN or internal SKU), offers (MRP), color, material if available, url.
+
+Sample JSON-LD block (replace placeholders):
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  "name": "<<<PRODUCT_NAME>>>",
+  "image": ["<<<PRIMARY_IMAGE_URL>>>"],
+  "brand": {"@type": "Brand", "name": "Kamal Plastics"},
+  "sku": "<<<HSN_OR_INTERNAL_SKU>>>",
+  "color": "<<<COLOR>>>",
+  "description": "<<<ONE_LINE_DESCRIPTION_OR KEY BENEFIT>>>",
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "INR",
+    "price": "<<<MRP_NUMBER_ONLY>>>",
+    "availability": "https://schema.org/InStock",
+    "url": "<<<CANONICAL_URL_TO_THIS_PRODUCT>>>"
+  }
+}
+</script>
+
+6) Accessibility & Micro-Interactions
+
+Ensure button labels have aria-label (e.g., “Download {Product Name} brochure (PDF)”).
+
+Keyboard-navigable image gallery; focus states on buttons.
+
+Smooth fade-ups on section entrances; 200–300ms hover transitions.
+
+Data Model (for CMS or JSON)
+
+Use consistent keys so the list page and detail page can auto-bind:
+
+{
+  "id": "uuid-or-sku",
+  "slug": "kebab-case-product-name",
+  "name": "Product Name",
+  "thumbnail": "/images/products/name-thumb.jpg",
+  "gallery": ["/images/products/name-1.jpg", "/images/products/name-2.jpg"],
+  "color": "Blue / Black / Custom",
+  "hsn": "3926",
+  "mrp": "1299",
+  "brochure_url": "/docs/brochures/product-name.pdf",
+  "category": "Injection Molded",
+  "tags": ["injection", "polypropylene", "blue"],
+  "specs": {
+    "Material": "PP / ABS",
+    "Dimensions": "120 x 80 x 30 mm",
+    "Weight": "140 g",
+    "Tolerance": "±0.2 mm",
+    "Temperature Range": "-10°C to 60°C",
+    "Finish": "Matte",
+    "Compliance": "RoHS",
+    "Packaging": "Box of 20",
+    "MOQ": "200 units",
+    "Lead Time": "10–14 days"
+  }
+}
+
+Routing & States
+
+List → Detail: Clicking View Details on any product card navigates to /products/kamal/{slug}.
+
+Empty States: If a product has no brochure, hide the button; if specs missing, show “Contact us for full specifications.”
+
+Errors: If slug not found, show a friendly 404 with button Back to Kamal Products.
+
+Suggested Text & CTA Labels
+
+View Details
+
+Download Brochure (PDF)
+
+WhatsApp Us
+
+Back to Kamal Products
+
+Request a Quote (optional secondary CTA in hero)
+
+Microcopy:
+
+“Have questions? Chat with our team on WhatsApp.”
+
+“Looking for bulk or custom orders? We’re happy to help.”
+
+Analytics (optional but recommended)
+
+Track:
+
+product_card_view_details_click (product_id, product_name, position, category)
+
+product_detail_brochure_download (product_id)
+
+product_detail_whatsapp_click (product_id)
+
+related_product_click (from_product_id, to_product_id)
+
+Performance & SEO Hygiene
+
+Lazy-load images on list page; priority load for hero image on detail page.
+
+Use next-gen images (WebP/AVIF) with fallbacks.
+
+Preload brochure link headers if commonly accessed.
+
+Unique meta title/description per product.
+
+Acceptance Criteria (recap)
+
+Listing page product cards show image + name + View Details only.
+
+View Details opens a dedicated product detail page with:
+
+Name, Color, HSN Code, MRP
+
+Download Brochure button
+
+WhatsApp button
+
+Technical Specifications section
+
+Related Products section above footer
+
+All components responsive; brand colors unchanged.
