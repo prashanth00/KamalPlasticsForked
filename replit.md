@@ -48,12 +48,35 @@ This is a static HTML website for Kamal Plastics, a PVC product manufacturing co
 - **Electrical Fittings**: PVC Elbows, Tees, Bends (ISI & FRLS variants)
 - **Spot Boxes & Insulators**: Spot Boxes, Wooden Reel Insulators
 
-### Rajal Brand Products (Legacy Design)
-- Junction Boxes (Open and Deep variants)
-- Fan Boxes
-- Ceiling Plates
-- PVC Bends
-- Spot Boxes
+### Rajal Products (Modern Two-Page Design)
+**Product Listing Page** (`rajal.html`):
+- Hero section with product category description
+- Category filter tabs (Junction Boxes, Fan Boxes, Ceiling Plates, Bends, Spot Boxes)
+- Clean product cards showing only: image, product name, "View Details" button
+- Responsive 3-column (desktop) / 2-column (tablet) / 1-column (mobile) grid layout
+
+**Product Detail Page** (`product-detail.html`):
+- Unified detail page for both Kamal and Rajal brands
+- Dynamic brand detection via URL parameter `?product={slug}&brand={brand}`
+- Hero section with product image and basic info (name, colors, HSN code, MRP)
+- Technical specifications grid
+- WhatsApp inquiry integration (9789096669)
+- Download brochure button
+- Related products carousel (brand-specific)
+- Breadcrumb navigation with brand-aware links
+- JSON-LD Product Schema for SEO
+
+**Product Data** (`js/rajal-products-data.js`):
+- 9 Rajal products with complete specifications
+- Helper functions: `getRajalProductBySlug()`, `getRajalProductsByCategory()`, `getRajalRelatedProducts()`, `getRajalCategories()`
+- URL pattern: `/product-detail.html?product={slug}&brand=rajal`
+
+### Rajal Brand Product Categories
+- **Junction Boxes**: 19mm Open, 25mm Open, 19mm Deep (2mm), 25mm Deep (2mm)
+- **Fan Boxes**: Rajal Fan Box
+- **Ceiling Plates**: Rajal Ceiling Plate
+- **Bends**: 19mm Bend, 25mm Bend
+- **Spot Boxes**: Rajal Spot Box
 
 ## Design System
 ### Color Palette
@@ -80,6 +103,12 @@ This is a static HTML website for Kamal Plastics, a PVC product manufacturing co
 
 ## Recent Changes
 ### October 2025
+- **Rajal Products Redesign**: Implemented modern two-page architecture
+  - Redesigned rajal.html with minimal product listing page and category filtering
+  - Created rajal-products-data.js with 9 products and helper functions
+  - Updated product-detail.html to dynamically handle both Kamal and Rajal brands
+  - Implemented brand-aware navigation, breadcrumbs, and related products
+  - Fixed category filtering bug (case-insensitive 'all' handling)
 - **Kamal Products Redesign**: Implemented modern two-page architecture
   - Created minimal product listing page with category filtering
   - Built comprehensive product detail pages with full specifications
@@ -106,10 +135,12 @@ This is a static HTML website for Kamal Plastics, a PVC product manufacturing co
 │   ├── bootstrap.min.css   # Bootstrap framework
 │   └── style.css           # Custom styles
 ├── js/
-│   ├── products-data.js    # Product database & helper functions
+│   ├── products-data.js    # Kamal product database & helper functions
+│   ├── rajal-products-data.js  # Rajal product database & helper functions
 │   └── main.js             # Site-wide JavaScript
 ├── img/
-│   └── kamal/              # Kamal product images by category
+│   ├── kamal/              # Kamal product images by category
+│   └── RAJALPRODUCTS/      # Rajal product images by category
 ├── lib/                    # Third-party libraries
 └── server.py               # Development server
 ```
