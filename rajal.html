@@ -2,10 +2,10 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <title>Kamal Plastics</title>
+    <title>Rajal Products | Kamal Plastics</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <meta content="" name="keywords" />
-    <meta content="" name="description" />
+    <meta content="Rajal PVC products, junction boxes, fan boxes, ceiling plates, bends, spot boxes" name="keywords" />
+    <meta content="Browse Kamal Plastics' Rajal brand - quality PVC electrical components including junction boxes, fan boxes, ceiling plates, and more." name="description" />
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="img/favicon.png" />
@@ -13,47 +13,207 @@
     <!-- Google Web Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500&family=Roboto:wght@500;700;900&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500&family=Roboto:wght@500;700;900&display=swap" rel="stylesheet" />
 
     <!-- Icon Font Stylesheet -->
-    <link
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
-      rel="stylesheet"
-    />
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css"
-      rel="stylesheet"
-    />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet" />
 
     <!-- Libraries Stylesheet -->
     <link href="lib/animate/animate.min.css" rel="stylesheet" />
     <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
-    <link
-      href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css"
-      rel="stylesheet"
-    />
 
     <!-- Customized Bootstrap Stylesheet -->
     <link href="css/bootstrap.min.css" rel="stylesheet" />
 
     <!-- Template Stylesheet -->
     <link href="css/style.css" rel="stylesheet" />
+
+    <style>
+      :root {
+        --primary: #7a2f0f;
+        --light: #eff5ff;
+        --dark: #1b2c51;
+      }
+
+      body {
+        line-height: 1.7;
+      }
+
+      h1, h2, h3, h4, h5, h6 {
+        font-weight: 600;
+      }
+
+      .page-header {
+        background: linear-gradient(rgba(26, 13, 5, 0.7), rgba(26, 13, 5, 0.7)), url('img/carousel-1.jpg') center center/cover;
+        padding: 100px 0 80px;
+      }
+
+      .page-header h1 {
+        font-size: 3rem;
+        font-weight: 700;
+        color: white;
+        margin-bottom: 1rem;
+      }
+
+      .page-header p {
+        font-size: 1.2rem;
+        color: rgba(255,255,255,0.9);
+        max-width: 700px;
+        margin: 0 auto;
+      }
+
+      .category-tabs {
+        background: white;
+        padding: 2rem 0;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      }
+
+      .category-tabs .nav-tabs {
+        border: none;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .category-tabs .nav-link {
+        border: none;
+        color: var(--dark);
+        font-weight: 600;
+        padding: 12px 30px;
+        margin: 5px 8px;
+        border-radius: 50px;
+        transition: all 0.3s ease;
+        font-size: 16px;
+      }
+
+      .category-tabs .nav-link:hover {
+        background: var(--light);
+        color: var(--primary);
+      }
+
+      .category-tabs .nav-link.active {
+        background: var(--primary);
+        color: white;
+        box-shadow: 0 4px 15px rgba(122, 47, 15, 0.3);
+      }
+
+      .product-card {
+        background: white;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+        transition: all 0.3s ease;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .product-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+      }
+
+      .product-image-container {
+        height: 300px;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #f8f9fa;
+      }
+
+      .product-image-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.3s ease;
+      }
+
+      .product-card:hover .product-image-container img {
+        transform: scale(1.1);
+      }
+
+      .product-card-body {
+        padding: 24px;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .product-card-title {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: var(--dark);
+        margin-bottom: 16px;
+        line-height: 1.4;
+      }
+
+      .btn-view-details {
+        display: inline-block;
+        padding: 10px 28px;
+        background: var(--primary);
+        color: white;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 14px;
+        transition: all 0.3s ease;
+        margin-top: auto;
+      }
+
+      .btn-view-details:hover {
+        background: var(--dark);
+        color: white;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(122, 47, 15, 0.3);
+      }
+
+      .products-section {
+        padding: 80px 0;
+        background: linear-gradient(to bottom, #ffffff 0%, var(--light) 100%);
+      }
+
+      @media (max-width: 768px) {
+        .page-header h1 {
+          font-size: 2rem;
+        }
+        .page-header p {
+          font-size: 1rem;
+        }
+        .category-tabs .nav-link {
+          font-size: 14px;
+          padding: 10px 20px;
+        }
+        .product-image-container {
+          height: 250px;
+        }
+      }
+
+      .no-products {
+        text-align: center;
+        padding: 60px 20px;
+        color: #666;
+      }
+
+      .loading-skeleton {
+        background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+        background-size: 200% 100%;
+        animation: loading 1.5s infinite;
+      }
+
+      @keyframes loading {
+        0% { background-position: 200% 0; }
+        100% { background-position: -200% 0; }
+      }
+    </style>
   </head>
 
   <body>
     <!-- Spinner Start -->
-    <div
-      id="spinner"
-      class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center"
-    >
-      <div
-        class="spinner-grow text-primary"
-        style="width: 3rem; height: 3rem"
-        role="status"
-      >
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+      <div class="spinner-grow text-primary" style="width: 3rem; height: 3rem" role="status">
         <span class="sr-only">Loading...</span>
       </div>
     </div>
@@ -79,16 +239,8 @@
             <small>+91 9486387322</small>
           </div>
           <div class="h-100 d-inline-flex align-items-center">
-            <a
-              class="btn btn-sm-square rounded-circle bg-white text-primary me-1"
-              href=""
-              ><i class="fab fa-facebook-f"></i
-            ></a>
-            <a
-              class="btn btn-sm-square rounded-circle bg-white text-primary me-0"
-              href=""
-              ><i class="fab fa-instagram"></i
-            ></a>
+            <a class="btn btn-sm-square rounded-circle bg-white text-primary me-1" href="" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+            <a class="btn btn-sm-square rounded-circle bg-white text-primary me-0" href="https://www.instagram.com/kamalplastics89?igsh=MW50ZTQ2dDFyY3c2aw==" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
           </div>
         </div>
       </div>
@@ -96,497 +248,137 @@
     <!-- Topbar End -->
 
     <!-- Navbar Start -->
-    <nav
-      class="navbar navbar-expand-lg bg-white navbar-light sticky-top p-0 wow fadeIn"
-      data-wow-delay="0.1s"
-    >
-      <a
-        href="index.html"
-        class="navbar-brand d-flex align-items-center px-4 px-lg-5"
-      >
-        <h1 class="m-0 text-primary" style="font-family: 'Maturasc'">
-          Kamal Plastics
-        </h1>
+    <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top p-0 wow fadeIn" data-wow-delay="0.1s">
+      <a href="index.html" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
+        <h1 class="m-0 text-primary" style="font-family: 'Maturasc'">Kamal Plastics</h1>
       </a>
-      <button
-        type="button"
-        class="navbar-toggler me-4"
-        data-bs-toggle="collapse"
-        data-bs-target="#navbarCollapse"
-      >
+      <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navbarCollapse">
         <div class="navbar-nav ms-auto p-4 p-lg-0">
           <a href="index.html" class="nav-item nav-link">Home</a>
           <a href="about.html" class="nav-item nav-link">About</a>
-          <a href="our-packaging.html" class="nav-item nav-link"
-            >Our Packaging</a
-          >
+          <a href="our-packaging.html" class="nav-item nav-link">Our Packaging</a>
           <div class="nav-item dropdown">
-            <a
-              href="kamal.html"
-              class="nav-link dropdown-toggle active"
-              data-bs-toggle="dropdown"
-              id="dropdownLink"
-              >Kamal Products</a
-            >
+            <a href="kamal.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" id="dropdownLink">Kamal Products</a>
             <script>
-              document
-                .getElementById("dropdownLink")
-                .addEventListener("click", function (event) {
-                  if (!event.target.classList.contains("show")) {
-                    window.location.href = "kamal.html"; // Redirects on first click
-                  }
-                });
+              document.getElementById("dropdownLink").addEventListener("click", function (event) {
+                if (!event.target.classList.contains("show")) {
+                  window.location.href = "kamal.html";
+                }
+              });
             </script>
-            <div
-              class="dropdown-menu rounded-0 rounded-bottom m-0 scrollable-dropdown"
-            >
-              <a href="kamal.html#19mm-deep-gold-3mm" class="dropdown-item"
-                >19mm Deep Gold (3mm)</a
-              >
-              <a href="kamal.html#25mm-deep-gold-3mm" class="dropdown-item"
-                >25mm Deep Gold (3mm)</a
-              >
-              <a href="kamal.html#19mm-deep-2mm" class="dropdown-item"
-                >19mm Deep(2mm)</a
-              >
-              <a href="kamal.html#25mm-deep-2mm" class="dropdown-item"
-                >25mm Deep(2mm)</a
-              >
-              <a href="kamal.html#19mm-open-3mm" class="dropdown-item"
-                >19mm Open(3mm)</a
-              >
-              <a href="kamal.html#25mm-open-3mm" class="dropdown-item"
-                >25mm Open(3mm)</a
-              >
-              <a href="kamal.html#pvc-circular-box-100mm" class="dropdown-item"
-                >PVC circular box(100mm)</a
-              >
-              <a href="kamal.html#pvc-circular-box-120mm" class="dropdown-item"
-                >PVC circular box(120mm)</a
-              >
-              <a
-                href="kamal.html#metal-fan-box-powder-coated-650g"
-                class="dropdown-item"
-                >Metal fan box(Powder coated 650 gms)</a
-              >
-              <a href="kamal.html#19mm-elbow-heavy" class="dropdown-item"
-                >19MM ELBOW HEAVY</a
-              >
-              <a href="kamal.html#25mm-elbow-heavy" class="dropdown-item"
-                >25MM ELBOW HEAVY</a
-              >
-              <a href="kamal.html#3-spot-box-6way" class="dropdown-item"
-                >3"SPOT BOX-6WAY</a
-              >
-              <a href="kamal.html#4-spot-box-heavy" class="dropdown-item"
-                >4“ SPOT BOX[HEAVY]</a
-              >
-              <a href="kamal.html#25mm-tee-heavy" class="dropdown-item"
-                >25MM Tee HEAVY</a
-              >
-              <a href="kamal.html#19mm-tee-heavy" class="dropdown-item"
-                >19MM Tee HEAVY</a
-              >
-              <a href="kamal.html#2-way-reel-insulator" class="dropdown-item"
-                >2 WAY(REEL) INSULATOR</a
-              >
-              <a href="kamal.html#4-way-reel-insulator" class="dropdown-item"
-                >4 WAY(REEL) INSULATOR</a
-              >
-              <a href="kamal.html#ceiling-plate-heavy-17g" class="dropdown-item"
-                >CEILING PLATE [HEAVY (17grams)]</a
-              >
-              <a href="kamal.html#ceiling-plate-light-12g" class="dropdown-item"
-                >CEILING PLATE [LIGHT (12grams)]</a
-              >
-              <a
-                href="kamal.html#5-fan-ceiling-plate-heavy-33g"
-                class="dropdown-item"
-                >5" FAN CEILING PLATE- HEAVY(33grams)</a
-              >
-              <a
-                href="kamal.html#6-fan-ceiling-plate-heavy-50g"
-                class="dropdown-item"
-                >6" FAN CEILING PLATE - HEAVY(50grams)</a
-              >
-              <a href="kamal.html#round-block-heavy" class="dropdown-item"
-                >ROUND BLOCK HEAVY</a
-              >
-              <a href="kamal.html#25mm-pvc-finolex-brnd" class="dropdown-item"
-                >25MM PVC FINOLEX BRND</a
-              >
-              <a
-                href="kamal.html#19mm-pvc-finolex-bend-mms"
-                class="dropdown-item"
-                >19MM PVC FINOLEX BEND (MMS)</a
-              >
-              <a
-                href="kamal.html#25mm-pvc-finolex-bend-mms"
-                class="dropdown-item"
-                >25MM PVC FINOLEX BEND (MMS)</a
-              >
-              <a
-                href="kamal.html#19mm-pvc-frls-bend-1-5mm"
-                class="dropdown-item"
-                >19MM PVC FRLS BEND(1.5MM)</a
-              >
-              <a
-                href="kamal.html#25mm-pvc-frls-bend-1-5mm"
-                class="dropdown-item"
-                >25MM PVC FRLS BEND (1.5MM)</a
-              >
-              <a href="kamal.html#19mm-pvc-frls-bend-2mm" class="dropdown-item"
-                >19MM PVC FRLS BEND (2.0MM)</a
-              >
-              <a href="kamal.html#25mm-pvc-frls-bend-2mm" class="dropdown-item"
-                >25MM PVC FRLS BEND(2.0MM)</a
-              >
+            <div class="dropdown-menu rounded-0 rounded-bottom m-0 scrollable-dropdown">
+              <a href="kamal.html#19mm-deep-gold-3mm" class="dropdown-item">19mm Deep Gold (3mm)</a>
+              <a href="kamal.html#25mm-deep-gold-3mm" class="dropdown-item">25mm Deep Gold (3mm)</a>
+              <a href="kamal.html#19mm-deep-2mm" class="dropdown-item">19mm Deep(2mm)</a>
+              <a href="kamal.html#25mm-deep-2mm" class="dropdown-item">25mm Deep(2mm)</a>
+              <a href="kamal.html#19mm-open-3mm" class="dropdown-item">19mm Open(3mm)</a>
+              <a href="kamal.html#25mm-open-3mm" class="dropdown-item">25mm Open(3mm)</a>
+              <a href="kamal.html#pvc-circular-box-100mm" class="dropdown-item">PVC circular box(100mm)</a>
+              <a href="kamal.html#pvc-circular-box-120mm" class="dropdown-item">PVC circular box(120mm)</a>
+              <a href="kamal.html#metal-fan-box-powder-coated-650g" class="dropdown-item">Metal fan box(Powder coated 650 gms)</a>
+              <a href="kamal.html#19mm-elbow-heavy" class="dropdown-item">19MM ELBOW HEAVY</a>
+              <a href="kamal.html#25mm-elbow-heavy" class="dropdown-item">25MM ELBOW HEAVY</a>
+              <a href="kamal.html#3-spot-box-6way" class="dropdown-item">3"SPOT BOX-6WAY</a>
+              <a href="kamal.html#4-spot-box-heavy" class="dropdown-item">4" SPOT BOX[HEAVY]</a>
+              <a href="kamal.html#25mm-tee-heavy" class="dropdown-item">25MM Tee HEAVY</a>
+              <a href="kamal.html#19mm-tee-heavy" class="dropdown-item">19MM Tee HEAVY</a>
+              <a href="kamal.html#2-way-reel-insulator" class="dropdown-item">2 WAY(REEL) INSULATOR</a>
+              <a href="kamal.html#4-way-reel-insulator" class="dropdown-item">4 WAY(REEL) INSULATOR</a>
+              <a href="kamal.html#ceiling-plate-heavy-17g" class="dropdown-item">CEILING PLATE [HEAVY (17grams)]</a>
+              <a href="kamal.html#ceiling-plate-light-12g" class="dropdown-item">CEILING PLATE [LIGHT (12grams)]</a>
+              <a href="kamal.html#5-fan-ceiling-plate-heavy-33g" class="dropdown-item">5" FAN CEILING PLATE- HEAVY(33grams)</a>
+              <a href="kamal.html#6-fan-ceiling-plate-heavy-50g" class="dropdown-item">6" FAN CEILING PLATE- HEAVY(50grams)</a>
             </div>
           </div>
-
           <div class="nav-item dropdown">
-            <a
-              href="rajal.html"
-              class="nav-link dropdown-toggle active"
-              data-bs-toggle="dropdown"
-              id="dropdownLink2"
-              >Rajal Products</a
-            >
+            <a href="rajal.html" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown" id="dropdownLink2">Rajal Products</a>
             <script>
-              document
-                .getElementById("dropdownLink2")
-                .addEventListener("click", function (event) {
-                  if (!event.target.classList.contains("show")) {
-                    window.location.href = "rajal.html"; // Redirects on first click
-                  }
-                });
+              document.getElementById("dropdownLink2").addEventListener("click", function (event) {
+                if (!event.target.classList.contains("show")) {
+                  window.location.href = "rajal.html";
+                }
+              });
             </script>
-            <div class="dropdown-menu rounded-0 rounded-bottom m-0">
-              <a href="rajal.html#rajal-19mm-open" class="dropdown-item"
-                >Rajal 19mm Open</a
-              >
-              <a href="rajal.html#rajal-25mm-open" class="dropdown-item"
-                >Rajal 25mm Open</a
-              >
-              <a href="rajal.html#rajal-19mm-deep" class="dropdown-item"
-                >Rajal 19mm Deep</a
-              >
-              <a href="rajal.html#rajal-25mm-deep" class="dropdown-item"
-                >Rajal 25mm Deep</a
-              >
-              <a href="rajal.html#rajal-fan-box" class="dropdown-item"
-                >RAJAL FAN BOX</a
-              >
-              <a href="rajal.html#rajal-ceiling-plate" class="dropdown-item"
-                >Rajal Ceiling Plate</a
-              >
-              <a href="rajal.html#rajal-19mm-bend" class="dropdown-item"
-                >RAJAL 19MM BEND</a
-              >
-              <a href="rajal.html#rajal-25mm-bend" class="dropdown-item"
-                >RAJAL 25MM BEND</a
-              >
-              <a href="rajal.html#rajal-spot-box" class="dropdown-item"
-                >RAJAL SPOT BOX</a
-              >
+            <div class="dropdown-menu rounded-0 rounded-bottom m-0 scrollable-dropdown">
+              <a href="rajal.html#rajal-19mm-open" class="dropdown-item">Rajal 19mm Open</a>
+              <a href="rajal.html#rajal-25mm-open" class="dropdown-item">Rajal 25mm Open</a>
+              <a href="rajal.html#rajal-19mm-deep" class="dropdown-item">Rajal 19mm Deep</a>
+              <a href="rajal.html#rajal-25mm-deep" class="dropdown-item">Rajal 25mm Deep</a>
+              <a href="rajal.html#rajal-fan-box" class="dropdown-item">RAJAL FAN BOX</a>
+              <a href="rajal.html#rajal-ceiling-plate" class="dropdown-item">Rajal Ceiling Plate</a>
+              <a href="rajal.html#rajal-19mm-bend" class="dropdown-item">RAJAL 19MM BEND</a>
+              <a href="rajal.html#rajal-25mm-bend" class="dropdown-item">RAJAL 25MM BEND</a>
+              <a href="rajal.html#rajal-spot-box" class="dropdown-item">RAJAL SPOT BOX</a>
             </div>
           </div>
           <a href="contact.html" class="nav-item nav-link">Contact</a>
         </div>
-        <a
-          href="https://docs.google.com/forms/d/e/1FAIpQLSeSKB7B2Lvc7a577Nlz-rfI_l7yeyjWPbGz5FJZBDuNsEQEiQ/viewform"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn btn-primary rounded-0 py-4 px-lg-5 d-none d-lg-block"
-          >Get Quote<i class="fa fa-arrow-right ms-3"></i
-        ></a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeSKB7B2Lvc7a577Nlz-rfI_l7yeyjWPbGz5FJZBDuNsEQEiQ/viewform" target="_blank" rel="noopener noreferrer" class="btn btn-primary rounded-0 py-4 px-lg-5 d-none d-lg-block">Get Quote<i class="fa fa-arrow-right ms-3"></i></a>
       </div>
     </nav>
     <!-- Navbar End -->
 
     <!-- Page Header Start -->
-    <div
-      class="container-fluid page-header py-5 mb-5 wow fadeIn"
-      data-wow-delay="0.1s"
-    >
-      <div class="container py-5">
-        <h1 class="display-3 text-white mb-3 animated slideInDown">
-          Rajal Collection
-        </h1>
-        <nav aria-label="breadcrumb animated slideInDown">
-          <ol class="breadcrumb text-uppercase mb-0">
-            <li class="breadcrumb-item">
-              <a class="text-white" href="#">Home</a>
-            </li>
-            <li class="breadcrumb-item">
-              <a class="text-white" href="#">Pages</a>
-            </li>
-            <li class="breadcrumb-item text-white active" aria-current="page">
-              Rajal Products
-            </li>
-          </ol>
-        </nav>
+    <div class="page-header text-center">
+      <div class="container">
+        <h1 class="text-white">Rajal Products</h1>
+        <p class="text-white">Discover our Rajal brand - reliable and affordable PVC electrical components for all your wiring needs</p>
       </div>
     </div>
     <!-- Page Header End -->
 
-    <!-- Product Start -->
-    <div class="container-xxl py-5">
+    <!-- Category Tabs Start -->
+    <div class="category-tabs">
       <div class="container">
-        <div
-          class="text-center mx-auto mb-5 wow fadeInUp"
-          data-wow-delay="0.1s"
-          style="max-width: 600px"
-        >
-          <p class="d-inline-block border rounded-pill py-1 px-4">
-            Rajal Products
-          </p>
-          <h1>Affordable & Reliable Plastic Solutions for Everyday Needs</h1>
-        </div>
-        <div class="row g-4">
-          <div
-            class="col-lg-3 col-md-6 wow fadeInUp"
-            id="rajal-19mm-open"
-            data-wow-delay="0.1s"
-          >
-            <div class="team-item position-relative rounded overflow-hidden">
-              <div class="overflow-hidden">
-                <img
-                  class="img-fluid"
-                  src="img/RAJALPRODUCTS/OpenJunction/19mmopen/Rajal19mm_Open.jpg"
-                  alt="Rajal 19mm Open"
-                />
-              </div>
-              <div class="team-text bg-light text-center p-4">
-                <h5>Rajal 19mm Open</h5>
-                <p class="text-primary">Milk White, Grey</p>
-                <div class="team-social text-center">
-                  <button class="rate-button">Rs 5.50/piece + GST</button>
-                </div>
-              </div>
-            </div>
-          </div>
+        <ul class="nav nav-tabs" id="categoryTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" data-category="all" onclick="filterProducts('all')">All Products</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" data-category="Junction Boxes" onclick="filterProducts('Junction Boxes')">Junction Boxes</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" data-category="Fan Boxes" onclick="filterProducts('Fan Boxes')">Fan Boxes</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" data-category="Ceiling Plates" onclick="filterProducts('Ceiling Plates')">Ceiling Plates</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" data-category="Bends" onclick="filterProducts('Bends')">Bends</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" data-category="Spot Boxes" onclick="filterProducts('Spot Boxes')">Spot Boxes</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <!-- Category Tabs End -->
 
-          <div
-            class="col-lg-3 col-md-6 wow fadeInUp"
-            id="rajal-25mm-open"
-            data-wow-delay="0.3s"
-          >
-            <div class="team-item position-relative rounded overflow-hidden">
-              <div class="overflow-hidden">
-                <img
-                  class="img-fluid"
-                  src="img/RAJALPRODUCTS/OpenJunction/25mm/Rajal 25mm Open.jpg"
-                  alt="Rajal 25mm Open"
-                />
-              </div>
-              <div class="team-text bg-light text-center p-4">
-                <h5>Rajal 25mm Open</h5>
-                <p class="text-primary">Milk White, Grey</p>
-                <div class="team-social text-center">
-                  <button class="rate-button">Rs 6.50/piece + GST</button>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div
-            class="col-lg-3 col-md-6 wow fadeInUp"
-            id="rajal-19mm-deep"
-            data-wow-delay="0.5s"
-          >
-            <div class="team-item position-relative rounded overflow-hidden">
-              <div class="overflow-hidden">
-                <img
-                  class="img-fluid"
-                  src="img/RAJALPRODUCTS/Deep2mm_Junction/19mm/Rajal19mm_Deep.jpg"
-                  alt="Rajal 19mm Deep"
-                />
-              </div>
-              <div class="team-text bg-light text-center p-4">
-                <h5>Rajal 19mm Deep</h5>
-                <p class="text-primary">Milk White, Grey</p>
-                <div class="team-social text-center">
-                  <button class="rate-button">Rs 8/piece + GST</button>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div
-            class="col-lg-3 col-md-6 wow fadeInUp"
-            id="rajal-25mm-deep"
-            data-wow-delay="0.7s"
-          >
-            <div class="team-item position-relative rounded overflow-hidden">
-              <div class="overflow-hidden">
-                <img
-                  class="img-fluid"
-                  src="img/RAJALPRODUCTS/Deep2mm_Junction/25mm/Rajal25mm_Deep.jpg"
-                  alt="Rajal 25mm Deep"
-                />
-              </div>
-              <div class="team-text bg-light text-center p-4">
-                <h5>Rajal 25mm Deep</h5>
-                <p class="text-primary">Milk White, Grey</p>
-                <div class="team-social text-center">
-                  <button class="rate-button">Rs 9/piece + GST</button>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div
-            class="col-lg-3 col-md-6 wow fadeInUp"
-            id="rajal-fan-box"
-            data-wow-delay="0.1s"
-          >
-            <div class="team-item position-relative rounded overflow-hidden">
-              <div class="overflow-hidden">
-                <img
-                  class="img-fluid"
-                  src="img/RAJALPRODUCTS/RAJALFANBOX/RAJALFANBOX.jpg"
-                  alt="RAJAL FAN BOX"
-                />
-              </div>
-              <div class="team-text bg-light text-center p-4">
-                <h5>Rajal Fan Box</h5>
-                <p class="text-primary">Milk White</p>
-                <div class="team-social text-center">
-                  <button class="rate-button">Rs 42/piece + GST</button>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div
-            class="col-lg-3 col-md-6 wow fadeInUp"
-            id="rajal-ceiling-plate"
-            data-wow-delay="0.3s"
-          >
-            <div class="team-item position-relative rounded overflow-hidden">
-              <div class="overflow-hidden">
-                <img
-                  class="img-fluid"
-                  src="img/RAJALPRODUCTS/RAJAL_CEILING_PLATE/Rajal_Ceiling_Plate.jpg"
-                  alt="Rajal Ceiling Plate"
-                />
-              </div>
-              <div class="team-text bg-light text-center p-4">
-                <h5>Rajal Ceiling Plate</h5>
-                <p class="text-primary">Milk White</p>
-                <div class="team-social text-center">
-                  <button class="rate-button">Rs 3.5/piece + GST</button>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div
-            class="col-lg-3 col-md-6 wow fadeInUp"
-            id="rajal-19mm-bend"
-            data-wow-delay="0.5s"
-          >
-            <div class="team-item position-relative rounded overflow-hidden">
-              <div class="overflow-hidden">
-                <img
-                  class="img-fluid"
-                  src="img/RAJALPRODUCTS/RAJALbend/19mm/RAJAL19mm_BEND.jpg"
-                  alt="RAJAL 19MM BEND"
-                />
-              </div>
-              <div class="team-text bg-light text-center p-4">
-                <h5>Rajal 19mm Bend</h5>
-                <p class="text-primary">Ivary</p>
-                <div class="team-social text-center">
-                  <button class="rate-button">Rs 3/piece + GST</button>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div
-            class="col-lg-3 col-md-6 wow fadeInUp"
-            id="rajal-25mm-bend"
-            data-wow-delay="0.7s"
-          >
-            <div class="team-item position-relative rounded overflow-hidden">
-              <div class="overflow-hidden">
-                <img
-                  class="img-fluid"
-                  src="img/RAJALPRODUCTS/RAJALbend/25mm/RAJAL25MM_BEND.jpg"
-                  alt="RAJAL 25MM BEND"
-                />
-              </div>
-              <div class="team-text bg-light text-center p-4">
-                <h5>Rajal 25mm Bend</h5>
-                <p class="text-primary">Ivary</p>
-                <div class="team-social text-center">
-                  <button class="rate-button">Rs 4/piece + GST</button>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div
-            class="col-lg-3 col-md-6 wow fadeInUp"
-            id="rajal-spot-box"
-            data-wow-delay="0.7s"
-          >
-            <div class="team-item position-relative rounded overflow-hidden">
-              <div class="overflow-hidden">
-                <img
-                  class="img-fluid"
-                  src="img/RAJALPRODUCTS/RAJAL_SPOT_BOX/RAJAL_SPOTBOX.jpg"
-                  alt="RAJAL SPOT BOX"
-                />
-              </div>
-              <div class="team-text bg-light text-center p-4">
-                <h5>Rajal Spot Box</h5>
-                <p class="text-primary">Milk White</p>
-                <div class="team-social text-center">
-                  <button class="rate-button">Rs 14/piece + GST</button>
-                </div>
-              </div>
-            </div>
-          </div>
+    <!-- Products Grid Start -->
+    <div class="products-section">
+      <div class="container">
+        <div id="productsGrid" class="row g-4">
+          <!-- Products will be loaded here by JavaScript -->
         </div>
       </div>
     </div>
-    <!-- Product End -->
+    <!-- Products Grid End -->
 
     <!-- Footer Start -->
-    <div
-      class="container-fluid bg-dark text-light footer mt-5 pt-5 wow fadeIn"
-      data-wow-delay="0.1s"
-    >
+    <div class="container-fluid bg-dark text-light footer mt-5 pt-5 wow fadeIn" data-wow-delay="0.1s">
       <div class="container py-5">
         <div class="row g-5">
           <div class="col-lg-3 col-md-6">
             <h5 class="text-light mb-4">Address</h5>
-            <p class="mb-2">
-              <i class="fa fa-map-marker-alt me-3"></i>No.14 Mohammed Nabi
-              Street, Roshanai, Tindivanam
-            </p>
-            <p class="mb-2">
-              <i class="fa fa-phone-alt me-3"></i>+91 9443397250, +91 9486387322
-            </p>
-            <p class="mb-2">
-              <i class="fa fa-envelope me-3"></i>
-              <a href="mailto:kamalplastic1989@gmail.com" class="text-white"
-                >kamalplastic1989@gmail.com</a
-              >
-            </p>
+            <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>No.14 Mohammed Nabi Street, Roshanai, Tindivanam</p>
+            <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+91 9443397250, +91 9486387322</p>
+            <p class="mb-2"><i class="fa fa-envelope me-3"></i><a href="mailto:kamalplastic1989@gmail.com" class="text-white">kamalplastic1989@gmail.com</a></p>
             <div class="d-flex pt-2">
-              <a class="btn btn-outline-light btn-social rounded-circle" href=""
-                ><i class="fab fa-instagram"></i>
-              </a>
-              <a class="btn btn-outline-light btn-social rounded-circle" href=""
-                ><i class="fab fa-facebook-f"></i
-              ></a>
+              <a class="btn btn-outline-light btn-social rounded-circle" href="https://www.instagram.com/kamalplastics89?igsh=MW50ZTQ2dDFyY3c2aw==" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+              <a class="btn btn-outline-light btn-social rounded-circle" href=""><i class="fab fa-facebook-f"></i></a>
             </div>
           </div>
           <div class="col-lg-3 col-md-6">
@@ -603,41 +395,24 @@
             <a class="btn btn-link" href="contact.html">Contact</a>
           </div>
           <div class="col-lg-3 col-md-6">
-            <h3 class="text-light mb-4" style="font-family: 'Maturasc'">
-              Kamal Plastics
-            </h3>
-            <p>
-              Dedicated to delivering high-quality PVC wiring solutions, we
-              foster sustainability and lasting partnerships. Our mission is to
-              enhance connectivity and well-being, empowering communities
-              through top-notch pipes and junctions.
-            </p>
+            <h3 class="text-light mb-4" style="font-family: 'Maturasc'">Kamal Plastics</h3>
+            <p>Dedicated to delivering high-quality PVC wiring solutions, we foster sustainability and lasting partnerships. Our mission is to enhance connectivity and well-being, empowering communities through top-notch pipes and junctions.</p>
           </div>
         </div>
       </div>
       <div class="container">
         <div class="copyright">
           <div class="row">
-            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-              &copy; <a class="border-bottom" href="#">kamalplastics.com</a>,
-              All Right Reserved.
-            </div>
-            <div class="col-md-6 text-center text-md-end">
-              <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
-              Designed By
-              <a class="border-bottom" href="">DigiVerza</a>
-            </div>
+            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">&copy; <a class="border-bottom" href="#">kamalplastics.com</a>, All Right Reserved.</div>
+            <div class="col-md-6 text-center text-md-end">Designed By <a class="border-bottom" href="">DigiVerza</a></div>
           </div>
         </div>
       </div>
     </div>
     <!-- Footer End -->
+
     <!-- Back to Top -->
-    <a
-      href="#"
-      class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"
-      ><i class="bi bi-arrow-up"></i
-    ></a>
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
 
     <!-- JavaScript Libraries -->
     <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
@@ -647,9 +422,63 @@
     <script src="lib/waypoints/waypoints.min.js"></script>
     <script src="lib/counterup/counterup.min.js"></script>
     <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-    <script src="lib/tempusdominus/js/moment.min.js"></script>
-    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
-    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!-- Products Data -->
+    <script src="js/rajal-products-data.js"></script>
+
+    <!-- Products Listing Script -->
+    <script>
+      let currentCategory = 'all';
+
+      // Render products
+      function renderProducts(products) {
+        const grid = document.getElementById('productsGrid');
+        
+        if (products.length === 0) {
+          grid.innerHTML = '<div class="col-12 no-products"><h3>No products found in this category</h3></div>';
+          return;
+        }
+
+        grid.innerHTML = products.map((product, index) => `
+          <div class="col-lg-4 col-md-6">
+            <div class="product-card">
+              <div class="product-image-container">
+                <img src="${product.thumbnail}" alt="${product.name}" loading="lazy">
+              </div>
+              <div class="product-card-body">
+                <h5 class="product-card-title">${product.name}</h5>
+                <a href="product-detail.html?product=${product.slug}&brand=rajal" class="btn-view-details" aria-label="View details for ${product.name}">
+                  View Details
+                </a>
+              </div>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      // Filter products by category
+      function filterProducts(category) {
+        currentCategory = category;
+        
+        // Update active tab
+        document.querySelectorAll('.category-tabs .nav-link').forEach(tab => {
+          tab.classList.remove('active');
+        });
+        document.querySelector(`[data-category="${category}"]`).classList.add('active');
+        
+        // Filter and render products
+        const filteredProducts = category === 'all' 
+          ? rajalProducts 
+          : rajalProducts.filter(p => p.category === category);
+        
+        renderProducts(filteredProducts);
+      }
+
+      // Initialize on page load
+      document.addEventListener('DOMContentLoaded', function() {
+        renderProducts(rajalProducts);
+      });
+    </script>
 
     <!-- Template Javascript -->
     <script src="js/main.js"></script>

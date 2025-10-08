@@ -623,7 +623,7 @@ function getProductBySlug(slug) {
 
 // Get products by category
 function getProductsByCategory(category) {
-  if (category === 'all') return kamalProducts;
+  if (category === 'all' || category === 'All Products') return kamalProducts;
   return kamalProducts.filter(product => product.category === category);
 }
 

@@ -408,7 +408,7 @@
         <nav aria-label="breadcrumb">
           <ol class="breadcrumb mb-0">
             <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-            <li class="breadcrumb-item"><a href="kamal.html">Kamal Products</a></li>
+            <li class="breadcrumb-item"><a id="breadcrumb-brand-link" href="kamal.html">Kamal Products</a></li>
             <li class="breadcrumb-item active" id="breadcrumb-product" aria-current="page">Product</li>
           </ol>
         </nav>
@@ -533,23 +533,30 @@
 
     <!-- Products Data -->
     <script src="js/products-data.js"></script>
+    <script src="js/rajal-products-data.js"></script>
 
     <!-- Product Detail Script -->
     <script>
-      // Get product slug from URL
+      // Get product slug and brand from URL
       const urlParams = new URLSearchParams(window.location.search);
       const productSlug = urlParams.get('product');
+      const brand = urlParams.get('brand') || 'kamal'; // Default to kamal if no brand specified
 
       if (!productSlug) {
-        window.location.href = 'kamal.html';
+        window.location.href = brand === 'rajal' ? 'rajal.html' : 'kamal.html';
       }
 
-      // Get product data
-      const product = getProductBySlug(productSlug);
+      // Get product data based on brand
+      const product = brand === 'rajal' 
+        ? getRajalProductBySlug(productSlug)
+        : getProductBySlug(productSlug);
 
       if (!product) {
-        window.location.href = 'kamal.html';
+        window.location.href = brand === 'rajal' ? 'rajal.html' : 'kamal.html';
       }
+
+      // Set brand name for display
+      const brandName = brand === 'rajal' ? 'Rajal' : 'Kamal';
 
       // Update page title and meta tags
       document.getElementById('page-title').textContent = `${product.name} | Kamal Plastics`;
@@ -561,6 +568,10 @@
       );
 
       // Update breadcrumb
+      const brandPageLink = brand === 'rajal' ? 'rajal.html' : 'kamal.html';
+      const brandPageText = brand === 'rajal' ? 'Rajal Products' : 'Kamal Products';
+      document.getElementById('breadcrumb-brand-link').href = brandPageLink;
+      document.getElementById('breadcrumb-brand-link').textContent = brandPageText;
       document.getElementById('breadcrumb-product').textContent = product.name;
 
       // Update product image
@@ -592,7 +603,7 @@
 
       // WhatsApp button
       const whatsappNumber = '919443397250';
-      const whatsappMessage = `Hi Kamal Plastics, I'm interested in ${product.name}. HSN: ${product.hsn}. Please share details.`;
+      const whatsappMessage = `Hi Kamal Plastics, I'm interested in ${brandName} ${product.name}. HSN: ${product.hsn}. Please share details.`;
       const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
       document.getElementById('whatsapp-btn').href = whatsappUrl;
 
@@ -633,7 +644,9 @@
       specsContainer.innerHTML = specsHTML;
 
       // Render related products
-      const relatedProducts = getRelatedProducts(product.id, 4);
+      const relatedProducts = brand === 'rajal' 
+        ? getRajalRelatedProducts(product.id, 4)
+        : getRelatedProducts(product.id, 4);
       const relatedContainer = document.getElementById('related-products-container');
       
       relatedContainer.innerHTML = relatedProducts.map(relatedProduct => `
@@ -644,7 +657,7 @@
             </div>
             <div class="related-product-body">
               <h5 class="related-product-title">${relatedProduct.name}</h5>
-              <a href="product-detail.html?product=${relatedProduct.slug}" class="btn-view-related" aria-label="View details for ${relatedProduct.name}">
+              <a href="product-detail.html?product=${relatedProduct.slug}&brand=${brand}" class="btn-view-related" aria-label="View details for ${relatedProduct.name}">
                 View Details
               </a>
             </div>
