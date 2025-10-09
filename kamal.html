@@ -464,7 +464,7 @@
         }
 
         grid.innerHTML = products.map((product, index) => `
-          <div class="col-lg-4 col-md-6">
+          <div class="col-lg-4 col-md-6" id="${product.slug}">
             <div class="product-card">
               <div class="product-image-container">
                 <img src="${product.thumbnail}" alt="${product.name}" loading="lazy">
@@ -501,6 +501,21 @@
       // Initialize on page load
       document.addEventListener('DOMContentLoaded', function() {
         renderProducts(kamalProducts);
+        
+        // Handle hash navigation (from dropdown links)
+        if (window.location.hash) {
+          const targetId = window.location.hash.substring(1);
+          setTimeout(() => {
+            const targetElement = document.getElementById(targetId);
+            if (targetElement) {
+              targetElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
+              targetElement.querySelector('.product-card')?.classList.add('highlight-product');
+              setTimeout(() => {
+                targetElement.querySelector('.product-card')?.classList.remove('highlight-product');
+              }, 2000);
+            }
+          }, 100);
+        }
       });
     </script>
 
