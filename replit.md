@@ -103,6 +103,11 @@ This is a static HTML website for Kamal Plastics, a PVC product manufacturing co
 
 ## Recent Changes
 ### October 2025
+- **Mobile Navigation Enhancement**: Added "Get Quote" link to mobile navigation menu
+  - Implemented mobile-specific "Get Quote" link in navbar across all pages
+  - Uses Bootstrap d-lg-none class to show only on mobile/tablet devices
+  - Desktop button version (d-none d-lg-block) remains unchanged
+  - Updated: index, about, contact, kamal, rajal, product-detail, our-packaging, 404 pages
 - **Rajal Products Redesign**: Implemented modern two-page architecture
   - Redesigned rajal.html with minimal product listing page and category filtering
   - Created rajal-products-data.js with 9 products and helper functions
