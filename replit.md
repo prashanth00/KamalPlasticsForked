@@ -103,6 +103,11 @@ This is a static HTML website for Kamal Plastics, a PVC product manufacturing co
 
 ## Recent Changes
 ### October 2025
+- **Dropdown Navigation to Product Cards**: Enabled direct navigation from dropdown menus to product cards
+  - Added product slug IDs to all dynamically rendered product cards
+  - Implemented smooth scroll navigation with hash anchors (e.g., kamal.html#product-slug)
+  - Added visual highlight animation (2s pulse effect) when navigating to a product
+  - Updated both kamal.html and rajal.html with scroll-to-product functionality
 - **Mobile Navigation Enhancement**: Added "Get Quote" link to mobile navigation menu
   - Implemented mobile-specific "Get Quote" link in navbar across all pages
   - Uses Bootstrap d-lg-none class to show only on mobile/tablet devices
