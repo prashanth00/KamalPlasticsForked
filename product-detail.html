@@ -381,24 +381,216 @@
     <!-- Topbar End -->
 
     <!-- Navbar Start -->
-    <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top p-0 wow fadeIn" data-wow-delay="0.1s">
-      <a href="index.html" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
-        <h1 class="m-0 text-primary" style="font-family: 'Maturasc'">Kamal Plastics</h1>
+    <nav
+      class="navbar navbar-expand-lg bg-white navbar-light sticky-top p-0 wow fadeIn"
+      data-wow-delay="0.1s"
+    >
+      <a
+        href="index.html"
+        class="navbar-brand d-flex align-items-center px-4 px-lg-5"
+      >
+        <h1 class="m-0 text-primary" style="font-family: 'Maturasc'">
+          Kamal Plastics
+        </h1>
       </a>
-      <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+      <button
+        type="button"
+        class="navbar-toggler me-4"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarCollapse"
+      >
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navbarCollapse">
         <div class="navbar-nav ms-auto p-4 p-lg-0">
           <a href="index.html" class="nav-item nav-link">Home</a>
           <a href="about.html" class="nav-item nav-link">About</a>
-          <a href="our-packaging.html" class="nav-item nav-link">Our Packaging</a>
-          <a href="kamal.html" class="nav-item nav-link active">Kamal Products</a>
-          <a href="rajal.html" class="nav-item nav-link">Rajal Products</a>
+          <a href="our-packaging.html" class="nav-item nav-link"
+            >Our Packaging</a
+          >
+          <div class="nav-item dropdown">
+            <a
+              href="kamal.html"
+              class="nav-link dropdown-toggle active"
+              data-bs-toggle="dropdown"
+              id="dropdownLink"
+              >Kamal Products</a
+            >
+            <script>
+              document
+                .getElementById("dropdownLink")
+                .addEventListener("click", function (event) {
+                  if (!event.target.classList.contains("show")) {
+                    window.location.href = "kamal.html"; // Redirects on first click
+                  }
+                });
+            </script>
+            <div
+              class="dropdown-menu rounded-0 rounded-bottom m-0 scrollable-dropdown"
+            >
+              <a href="kamal.html#19mm-deep-gold-3mm" class="dropdown-item"
+                >19mm Deep Gold (3mm)</a
+              >
+              <a href="kamal.html#25mm-deep-gold-3mm" class="dropdown-item"
+                >25mm Deep Gold (3mm)</a
+              >
+              <a href="kamal.html#19mm-deep-2mm" class="dropdown-item"
+                >19mm Deep(2mm)</a
+              >
+              <a href="kamal.html#25mm-deep-2mm" class="dropdown-item"
+                >25mm Deep(2mm)</a
+              >
+              <a href="kamal.html#19mm-open-3mm" class="dropdown-item"
+                >19mm Open(3mm)</a
+              >
+              <a href="kamal.html#25mm-open-3mm" class="dropdown-item"
+                >25mm Open(3mm)</a
+              >
+              <a href="kamal.html#pvc-circular-box-100mm" class="dropdown-item"
+                >PVC circular box(100mm)</a
+              >
+              <a href="kamal.html#pvc-circular-box-120mm" class="dropdown-item"
+                >PVC circular box(120mm)</a
+              >
+              <a
+                href="kamal.html#metal-fan-box-powder-coated-650g"
+                class="dropdown-item"
+                >Metal fan box(Powder coated 650 gms)</a
+              >
+              <a href="kamal.html#19mm-elbow-heavy" class="dropdown-item"
+                >19MM ELBOW HEAVY</a
+              >
+              <a href="kamal.html#25mm-elbow-heavy" class="dropdown-item"
+                >25MM ELBOW HEAVY</a
+              >
+              <a href="kamal.html#3-spot-box-6way" class="dropdown-item"
+                >3"SPOT BOX-6WAY</a
+              >
+              <a href="kamal.html#4-spot-box-heavy" class="dropdown-item"
+                >4" SPOT BOX[HEAVY]</a
+              >
+              <a href="kamal.html#25mm-tee-heavy" class="dropdown-item"
+                >25MM Tee HEAVY</a
+              >
+              <a href="kamal.html#19mm-tee-heavy" class="dropdown-item"
+                >19MM Tee HEAVY</a
+              >
+              <a href="kamal.html#2-way-reel-insulator" class="dropdown-item"
+                >2 WAY(REEL) INSULATOR</a
+              >
+              <a href="kamal.html#4-way-reel-insulator" class="dropdown-item"
+                >4 WAY(REEL) INSULATOR</a
+              >
+              <a href="kamal.html#ceiling-plate-heavy-17g" class="dropdown-item"
+                >CEILING PLATE [HEAVY (17grams)]</a
+              >
+              <a href="kamal.html#ceiling-plate-light-12g" class="dropdown-item"
+                >CEILING PLATE [LIGHT (12grams)]</a
+              >
+              <a
+                href="kamal.html#5-fan-ceiling-plate-heavy-33g"
+                class="dropdown-item"
+                >5" FAN CEILING PLATE- HEAVY(33grams)</a
+              >
+              <a
+                href="kamal.html#6-fan-ceiling-plate-heavy-50g"
+                class="dropdown-item"
+                >6" FAN CEILING PLATE - HEAVY(50grams)</a
+              >
+              <a href="kamal.html#round-block-heavy" class="dropdown-item"
+                >ROUND BLOCK HEAVY</a
+              >
+              <a href="kamal.html#25mm-pvc-finolex-brnd" class="dropdown-item"
+                >25MM PVC FINOLEX BRND</a
+              >
+              <a
+                href="kamal.html#19mm-pvc-finolex-bend-mms"
+                class="dropdown-item"
+                >19MM PVC FINOLEX BEND (MMS)</a
+              >
+              <a
+                href="kamal.html#25mm-pvc-finolex-bend-mms"
+                class="dropdown-item"
+                >25MM PVC FINOLEX BEND (MMS)</a
+              >
+              <a
+                href="kamal.html#19mm-pvc-frls-bend-1-5mm"
+                class="dropdown-item"
+                >19MM PVC FRLS BEND(1.5MM)</a
+              >
+              <a
+                href="kamal.html#25mm-pvc-frls-bend-1-5mm"
+                class="dropdown-item"
+                >25MM PVC FRLS BEND (1.5MM)</a
+              >
+              <a href="kamal.html#19mm-pvc-frls-bend-2mm" class="dropdown-item"
+                >19MM PVC FRLS BEND (2.0MM)</a
+              >
+              <a href="kamal.html#25mm-pvc-frls-bend-2mm" class="dropdown-item"
+                >25MM PVC FRLS BEND(2.0MM)</a
+              >
+            </div>
+          </div>
+
+          <div class="nav-item dropdown">
+            <a
+              href="rajal.html"
+              class="nav-link dropdown-toggle active"
+              data-bs-toggle="dropdown"
+              id="dropdownLink2"
+              >Rajal Products</a
+            >
+            <script>
+              document
+                .getElementById("dropdownLink2")
+                .addEventListener("click", function (event) {
+                  if (!event.target.classList.contains("show")) {
+                    window.location.href = "rajal.html"; // Redirects on first click
+                  }
+                });
+            </script>
+            <div
+              class="dropdown-menu rounded-0 rounded-bottom m-0 scrollable-dropdown"
+            >
+              <a href="rajal.html#rajal-19mm-open" class="dropdown-item"
+                >Rajal 19mm Open</a
+              >
+              <a href="rajal.html#rajal-25mm-open" class="dropdown-item"
+                >Rajal 25mm Open</a
+              >
+              <a href="rajal.html#rajal-19mm-deep" class="dropdown-item"
+                >Rajal 19mm Deep</a
+              >
+              <a href="rajal.html#rajal-25mm-deep" class="dropdown-item"
+                >Rajal 25mm Deep</a
+              >
+              <a href="rajal.html#rajal-fan-box" class="dropdown-item"
+                >RAJAL FAN BOX</a
+              >
+              <a href="rajal.html#rajal-ceiling-plate" class="dropdown-item"
+                >Rajal Ceiling Plate</a
+              >
+              <a href="rajal.html#rajal-19mm-bend" class="dropdown-item"
+                >RAJAL 19MM BEND</a
+              >
+              <a href="rajal.html#rajal-25mm-bend" class="dropdown-item"
+                >RAJAL 25MM BEND</a
+              >
+              <a href="rajal.html#rajal-spot-box" class="dropdown-item"
+                >RAJAL SPOT BOX</a
+              >
+            </div>
+          </div>
           <a href="contact.html" class="nav-item nav-link">Contact</a>
           <a href="https://docs.google.com/forms/d/e/1FAIpQLSeSKB7B2Lvc7a577Nlz-rfI_l7yeyjWPbGz5FJZBDuNsEQEiQ/viewform" target="_blank" rel="noopener noreferrer" class="nav-item nav-link d-lg-none">Get Quote</a>
         </div>
-        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeSKB7B2Lvc7a577Nlz-rfI_l7yeyjWPbGz5FJZBDuNsEQEiQ/viewform" target="_blank" rel="noopener noreferrer" class="btn btn-primary rounded-0 py-4 px-lg-5 d-none d-lg-block">Get Quote<i class="fa fa-arrow-right ms-3"></i></a>
+        <a
+          href="https://docs.google.com/forms/d/e/1FAIpQLSeSKB7B2Lvc7a577Nlz-rfI_l7yeyjWPbGz5FJZBDuNsEQEiQ/viewform"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary rounded-0 py-4 px-lg-5 d-none d-lg-block"
+          >Get Quote<i class="fa fa-arrow-right ms-3"></i
+        ></a>
       </div>
     </nav>
     <!-- Navbar End -->
