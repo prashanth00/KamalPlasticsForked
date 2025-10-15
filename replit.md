@@ -106,9 +106,8 @@ This is a static HTML website for Kamal Plastics, a PVC product manufacturing co
 - **Image Blur Loading Effect**: Implemented progressive blur-to-clear loading for all page images
   - Added CSS blur effect (20px blur) on initial load with smooth transition (0.5s ease)
   - Images start blurred and scaled (1.1x), then transition to sharp and normal size when loaded
-  - Implemented on index.html, about.html, contact.html, our-packaging.html, and product-detail.html
-  - NOT applied to kamal.html and rajal.html product listing pages (kept instant loading for product browsing)
-  - Enhances perceived performance and user experience during image loading
+  - Implemented on ALL pages: index.html, about.html, contact.html, our-packaging.html, product-detail.html, kamal.html, and rajal.html
+  - Enhances perceived performance and user experience during image loading across the entire website
 - **Product Detail Navigation Enhancement**: Updated navbar in product-detail.html to match index.html
   - Added full dropdown menus for Kamal Products (29 items) and Rajal Products (9 items)
   - Implemented smart click behavior: first click navigates to page, second click shows dropdown
