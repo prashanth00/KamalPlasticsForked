@@ -103,6 +103,16 @@ This is a static HTML website for Kamal Plastics, a PVC product manufacturing co
 
 ## Recent Changes
 ### October 2025
+- **Image Blur Loading Effect**: Implemented progressive blur-to-clear loading for product images
+  - Added CSS blur effect (20px blur) on initial load with smooth transition (0.5s ease)
+  - Images start blurred and scaled (1.1x), then transition to sharp and normal size when loaded
+  - Implemented on both kamal.html and rajal.html product listing pages
+  - Enhances perceived performance and user experience during image loading
+- **Product Detail Navigation Enhancement**: Updated navbar in product-detail.html to match index.html
+  - Added full dropdown menus for Kamal Products (29 items) and Rajal Products (9 items)
+  - Implemented smart click behavior: first click navigates to page, second click shows dropdown
+  - Consistent navigation experience across all pages
+- **Footer Credit Update**: Changed designer credit from "DigiVerza" to "DigiVerz" across all 7 pages
 - **Dropdown Navigation to Product Cards**: Enabled direct navigation from dropdown menus to product cards
   - Added product slug IDs to all dynamically rendered product cards
   - Implemented smooth scroll navigation with hash anchors (e.g., kamal.html#product-slug)
