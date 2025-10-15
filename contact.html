@@ -42,6 +42,20 @@
 
     <!-- Template Stylesheet -->
     <link href="css/style.css" rel="stylesheet" />
+
+    <style>
+      /* Blur Loading Effect */
+      img {
+        filter: blur(20px);
+        transform: scale(1.1);
+        transition: filter 0.5s ease, transform 0.5s ease;
+      }
+
+      img.loaded {
+        filter: blur(0);
+        transform: scale(1);
+      }
+    </style>
   </head>
 
   <body>
@@ -620,5 +634,21 @@
 
     <!-- Template Javascript -->
     <script src="js/main.js"></script>
+
+    <!-- Blur Loading Script -->
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        const images = document.querySelectorAll('img');
+        images.forEach(img => {
+          if (img.complete) {
+            img.classList.add('loaded');
+          } else {
+            img.addEventListener('load', function() {
+              this.classList.add('loaded');
+            });
+          }
+        });
+      });
+    </script>
   </body>
 </html>
