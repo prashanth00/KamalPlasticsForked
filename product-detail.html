@@ -4,8 +4,16 @@
     <meta charset="utf-8" />
     <title id="page-title">Product Details | Kamal Plastics</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <meta id="meta-description" content="Explore product details from Kamal Plastics" name="description" />
-    <meta id="meta-keywords" content="PVC products, Kamal Plastics" name="keywords" />
+    <meta
+      id="meta-description"
+      content="Explore product details from Kamal Plastics"
+      name="description"
+    />
+    <meta
+      id="meta-keywords"
+      content="PVC products, Kamal Plastics"
+      name="keywords"
+    />
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="img/favicon.png" />
@@ -13,11 +21,20 @@
     <!-- Google Web Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@400;500&family=Roboto:wght@500;700;900&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@400;500&family=Roboto:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- Icon Font Stylesheet -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
 
     <!-- Libraries Stylesheet -->
     <link href="lib/animate/animate.min.css" rel="stylesheet" />
@@ -39,13 +56,18 @@
       }
 
       body {
-        font-family: 'Poppins', sans-serif;
+        font-family: "Poppins", sans-serif;
         line-height: 1.7;
         font-size: 16px;
       }
 
-      h1, h2, h3, h4, h5, h6 {
-        font-family: 'Poppins', sans-serif;
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "Poppins", sans-serif;
         font-weight: 600;
       }
 
@@ -77,7 +99,7 @@
         position: relative;
         border-radius: 20px;
         overflow: hidden;
-        box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
         background: #f8f9fa;
       }
 
@@ -91,7 +113,7 @@
         background: white;
         padding: 2rem;
         border-radius: 20px;
-        box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+        box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
       }
 
       .product-info-panel h1 {
@@ -166,9 +188,9 @@
       }
 
       .btn-secondary-action {
-        background: #25D366;
+        background: #25d366;
         color: white;
-        border: 2px solid #25D366;
+        border: 2px solid #25d366;
         padding: 14px 32px;
         border-radius: 50px;
         font-weight: 600;
@@ -212,7 +234,7 @@
         background: white;
         border-radius: 20px;
         padding: 2.5rem;
-        box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+        box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
       }
 
       .spec-row {
@@ -253,14 +275,14 @@
         background: white;
         border-radius: 16px;
         overflow: hidden;
-        box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
         transition: all 0.4s ease;
         height: 100%;
       }
 
       .related-product-card:hover {
         transform: translateY(-8px);
-        box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
       }
 
       .related-product-image {
@@ -315,50 +337,54 @@
       }
 
       @media (max-width: 768px) {
+        .section-title {
+          font-size: 2rem;
+        }
         .product-info-panel h1 {
           font-size: 2rem;
         }
-        .spec-row {
-          grid-template-columns: 1fr;
-          gap: 1rem;
-        }
-        .action-buttons {
-          flex-direction: column;
-        }
-        .btn-primary-action,
-        .btn-secondary-action {
-          width: 100%;
-          justify-content: center;
-        }
+      }
+
+      .related-product-link {
+        text-decoration: none;
+        color: inherit;
+        display: block;
+        height: 100%;
+      }
+
+      .related-product-link:hover {
+        text-decoration: none;
+        color: inherit;
       }
 
       @keyframes fadeIn {
-        from { opacity: 0; transform: translateY(20px); }
-        to { opacity: 1; transform: translateY(0); }
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
       }
 
       .animate-fade-in {
-        animation: fadeIn 0.6s ease;
+        animation: fadeIn 0.5s ease-in;
       }
 
       /* Blur Loading Effect */
-      img {
-        filter: blur(20px);
-        transform: scale(1.1);
-        transition: filter 0.5s ease, transform 0.5s ease;
-      }
-
-      img.loaded {
-        filter: blur(0);
-        transform: scale(1);
-      }
     </style>
   </head>
 
   <body>
     <!-- Spinner Start -->
-    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-      <div class="spinner-grow text-primary" style="width: 3rem; height: 3rem" role="status">
+    <div
+      id="spinner"
+      class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center"
+    >
+      <div
+        class="spinner-grow text-primary"
+        style="width: 3rem; height: 3rem"
+        role="status"
+      >
         <span class="sr-only">Loading...</span>
       </div>
     </div>
@@ -384,8 +410,21 @@
             <small>+91 9486387322</small>
           </div>
           <div class="h-100 d-inline-flex align-items-center">
-            <a class="btn btn-sm-square rounded-circle bg-white text-primary me-1" href="" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
-            <a class="btn btn-sm-square rounded-circle bg-white text-primary me-0" href="https://www.instagram.com/kamalplastics89?igsh=MW50ZTQ2dDFyY3c2aw==" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+            <a
+              class="btn btn-sm-square rounded-circle bg-white text-primary me-1"
+              href=""
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a
+              class="btn btn-sm-square rounded-circle bg-white text-primary me-0"
+              href="https://www.instagram.com/kamalplastics89"
+              target="_blank"
+              rel="noopener noreferrer"
+              style="margin-right: 5px"
+              ><i class="fab fa-instagram"></i
+            ></a>
           </div>
         </div>
       </div>
@@ -594,7 +633,13 @@
             </div>
           </div>
           <a href="contact.html" class="nav-item nav-link">Contact</a>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSeSKB7B2Lvc7a577Nlz-rfI_l7yeyjWPbGz5FJZBDuNsEQEiQ/viewform" target="_blank" rel="noopener noreferrer" class="nav-item nav-link d-lg-none">Get Quote</a>
+          <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLSeSKB7B2Lvc7a577Nlz-rfI_l7yeyjWPbGz5FJZBDuNsEQEiQ/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="nav-item nav-link d-lg-none"
+            >Get Quote</a
+          >
         </div>
         <a
           href="https://docs.google.com/forms/d/e/1FAIpQLSeSKB7B2Lvc7a577Nlz-rfI_l7yeyjWPbGz5FJZBDuNsEQEiQ/viewform"
@@ -613,8 +658,16 @@
         <nav aria-label="breadcrumb">
           <ol class="breadcrumb mb-0">
             <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-            <li class="breadcrumb-item"><a id="breadcrumb-brand-link" href="kamal.html">Kamal Products</a></li>
-            <li class="breadcrumb-item active" id="breadcrumb-product" aria-current="page">Product</li>
+            <li class="breadcrumb-item">
+              <a id="breadcrumb-brand-link" href="kamal.html">Kamal Products</a>
+            </li>
+            <li
+              class="breadcrumb-item active"
+              id="breadcrumb-product"
+              aria-current="page"
+            >
+              Product
+            </li>
           </ol>
         </nav>
       </div>
@@ -633,7 +686,7 @@
           <div class="col-lg-6">
             <div class="product-info-panel animate-fade-in">
               <h1 id="product-name"></h1>
-              
+
               <div class="product-price">
                 ₹<span id="product-mrp"></span> <small>+ GST</small>
               </div>
@@ -643,15 +696,30 @@
               </div>
 
               <div class="action-buttons">
-                <a href="#" id="whatsapp-btn" class="btn-secondary-action" target="_blank" rel="noopener noreferrer" aria-label="Contact via WhatsApp">
+                <a
+                  href="#"
+                  id="whatsapp-btn"
+                  class="btn-secondary-action"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Contact via WhatsApp"
+                >
                   <i class="fab fa-whatsapp"></i> WhatsApp
                 </a>
-                <a href="#" id="brochure-btn" class="btn-primary-action" aria-label="Download product brochure">
+                <a
+                  href="#"
+                  id="brochure-btn"
+                  class="btn-primary-action"
+                  aria-label="Download product brochure"
+                >
                   <i class="fas fa-download"></i> Download Brochure
                 </a>
               </div>
 
-              <p class="microcopy">Bulk orders & custom requests welcome. Contact us for special pricing.</p>
+              <p class="microcopy">
+                Bulk orders & custom requests welcome. Contact us for special
+                pricing.
+              </p>
             </div>
           </div>
         </div>
@@ -682,17 +750,39 @@
     <!-- Related Products Section End -->
 
     <!-- Footer Start -->
-    <div class="container-fluid bg-dark text-light footer mt-5 pt-5 wow fadeIn" data-wow-delay="0.1s">
+    <div
+      class="container-fluid bg-dark text-light footer mt-5 pt-5 wow fadeIn"
+      data-wow-delay="0.1s"
+    >
       <div class="container py-5">
         <div class="row g-5">
           <div class="col-lg-3 col-md-6">
             <h5 class="text-light mb-4">Address</h5>
-            <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>No.14 Mohammed Nabi Street, Roshanai, Tindivanam</p>
-            <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+91 9443397250, +91 9486387322</p>
-            <p class="mb-2"><i class="fa fa-envelope me-3"></i><a href="mailto:kamalplastic1989@gmail.com" class="text-white">kamalplastic1989@gmail.com</a></p>
+            <p class="mb-2">
+              <i class="fa fa-map-marker-alt me-3"></i>No.14 Mohammed Nabi
+              Street, Roshanai, Tindivanam
+            </p>
+            <p class="mb-2">
+              <i class="fa fa-phone-alt me-3"></i>+91 9443397250, +91 9486387322
+            </p>
+            <p class="mb-2">
+              <i class="fa fa-envelope me-3"></i
+              ><a href="mailto:kamalplastic1989@gmail.com" class="text-white"
+                >kamalplastic1989@gmail.com</a
+              >
+            </p>
             <div class="d-flex pt-2">
-              <a class="btn btn-outline-light btn-social rounded-circle" href="https://www.instagram.com/kamalplastics89?igsh=MW50ZTQ2dDFyY3c2aw==" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
-              <a class="btn btn-outline-light btn-social rounded-circle" href=""><i class="fab fa-facebook-f"></i></a>
+              <a
+                class="btn btn-sm-square rounded-circle bg-white text-primary me-0"
+                href="https://www.instagram.com/kamalplastics89"
+                target="_blank"
+                rel="noopener noreferrer"
+                style="margin-right: 5px"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a class="btn btn-outline-light btn-social rounded-circle" href=""
+                ><i class="fab fa-facebook-f"></i
+              ></a>
             </div>
           </div>
           <div class="col-lg-3 col-md-6">
@@ -709,16 +799,28 @@
             <a class="btn btn-link" href="contact.html">Contact</a>
           </div>
           <div class="col-lg-3 col-md-6">
-            <h3 class="text-light mb-4" style="font-family: 'Maturasc'">Kamal Plastics</h3>
-            <p>Dedicated to delivering high-quality PVC wiring solutions, we foster sustainability and lasting partnerships. Our mission is to enhance connectivity and well-being, empowering communities through top-notch pipes and junctions.</p>
+            <h3 class="text-light mb-4" style="font-family: 'Maturasc'">
+              Kamal Plastics
+            </h3>
+            <p>
+              Dedicated to delivering high-quality PVC wiring solutions, we
+              foster sustainability and lasting partnerships. Our mission is to
+              enhance connectivity and well-being, empowering communities
+              through top-notch pipes and junctions.
+            </p>
           </div>
         </div>
       </div>
       <div class="container">
         <div class="copyright">
           <div class="row">
-            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">&copy; <a class="border-bottom" href="#">kamalplastics.com</a>, All Right Reserved.</div>
-            <div class="col-md-6 text-center text-md-end">Designed By <a class="border-bottom" href="">DigiVerz</a></div>
+            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+              &copy; <a class="border-bottom" href="#">kamalplastics.com</a>,
+              All Right Reserved.
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+              Designed By <a class="border-bottom" href="">DigiVerz</a>
+            </div>
           </div>
         </div>
       </div>
@@ -726,7 +828,11 @@
     <!-- Footer End -->
 
     <!-- Back to Top -->
-    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
+    <a
+      href="#"
+      class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"
+      ><i class="bi bi-arrow-up"></i
+    ></a>
 
     <!-- JavaScript Libraries -->
     <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
@@ -744,53 +850,64 @@
     <script>
       // Get product slug and brand from URL
       const urlParams = new URLSearchParams(window.location.search);
-      const productSlug = urlParams.get('product');
-      const brand = urlParams.get('brand') || 'kamal'; // Default to kamal if no brand specified
+      const productSlug = urlParams.get("product");
+      const brand = urlParams.get("brand") || "kamal"; // Default to kamal if no brand specified
 
       if (!productSlug) {
-        window.location.href = brand === 'rajal' ? 'rajal.html' : 'kamal.html';
+        window.location.href = brand === "rajal" ? "rajal.html" : "kamal.html";
       }
 
       // Get product data based on brand
-      const product = brand === 'rajal' 
-        ? getRajalProductBySlug(productSlug)
-        : getProductBySlug(productSlug);
+      const product =
+        brand === "rajal"
+          ? getRajalProductBySlug(productSlug)
+          : getProductBySlug(productSlug);
 
       if (!product) {
-        window.location.href = brand === 'rajal' ? 'rajal.html' : 'kamal.html';
+        window.location.href = brand === "rajal" ? "rajal.html" : "kamal.html";
       }
 
       // Set brand name for display
-      const brandName = brand === 'rajal' ? 'Rajal' : 'Kamal';
+      const brandName = brand === "rajal" ? "Rajal" : "Kamal";
 
       // Update page title and meta tags
-      document.getElementById('page-title').textContent = `${product.name} | Kamal Plastics`;
-      document.getElementById('meta-description').setAttribute('content', 
-        `Explore ${product.name} with ${product.color} colors. HSN ${product.hsn}. MRP ₹${product.mrp} + GST. Download brochure or WhatsApp us for bulk/custom orders.`
-      );
-      document.getElementById('meta-keywords').setAttribute('content', 
-        `${product.name}, ${product.category}, HSN ${product.hsn}, Kamal Plastics, PVC products`
-      );
+      document.getElementById(
+        "page-title"
+      ).textContent = `${product.name} | Kamal Plastics`;
+      document
+        .getElementById("meta-description")
+        .setAttribute(
+          "content",
+          `Explore ${product.name} with ${product.color} colors. HSN ${product.hsn}. MRP ₹${product.mrp} + GST. Download brochure or WhatsApp us for bulk/custom orders.`
+        );
+      document
+        .getElementById("meta-keywords")
+        .setAttribute(
+          "content",
+          `${product.name}, ${product.category}, HSN ${product.hsn}, Kamal Plastics, PVC products`
+        );
 
       // Update breadcrumb
-      const brandPageLink = brand === 'rajal' ? 'rajal.html' : 'kamal.html';
-      const brandPageText = brand === 'rajal' ? 'Rajal Products' : 'Kamal Products';
-      document.getElementById('breadcrumb-brand-link').href = brandPageLink;
-      document.getElementById('breadcrumb-brand-link').textContent = brandPageText;
-      document.getElementById('breadcrumb-product').textContent = product.name;
+      const brandPageLink = brand === "rajal" ? "rajal.html" : "kamal.html";
+      const brandPageText =
+        brand === "rajal" ? "Rajal Products" : "Kamal Products";
+      document.getElementById("breadcrumb-brand-link").href = brandPageLink;
+      document.getElementById("breadcrumb-brand-link").textContent =
+        brandPageText;
+      document.getElementById("breadcrumb-product").textContent = product.name;
 
       // Update product image
-      document.getElementById('product-image').src = product.thumbnail;
-      document.getElementById('product-image').alt = product.name;
+      document.getElementById("product-image").src = product.thumbnail;
+      document.getElementById("product-image").alt = product.name;
 
       // Update product name
-      document.getElementById('product-name').textContent = product.name;
+      document.getElementById("product-name").textContent = product.name;
 
       // Update product price
-      document.getElementById('product-mrp').textContent = product.mrp;
+      document.getElementById("product-mrp").textContent = product.mrp;
 
       // Update product info
-      const infoContainer = document.getElementById('product-info-items');
+      const infoContainer = document.getElementById("product-info-items");
       infoContainer.innerHTML = `
         <div class="product-info-item">
           <div class="product-info-label">Color:</div>
@@ -807,22 +924,25 @@
       `;
 
       // WhatsApp button
-      const whatsappNumber = '919443397250';
+      const whatsappNumber = "919443397250";
       const whatsappMessage = `Hi Kamal Plastics, I'm interested in ${brandName} ${product.name}. HSN: ${product.hsn}. Please share details.`;
-      const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
-      document.getElementById('whatsapp-btn').href = whatsappUrl;
+      const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
+        whatsappMessage
+      )}`;
+      document.getElementById("whatsapp-btn").href = whatsappUrl;
 
       // Brochure button - redirect to quote form for now
-      document.getElementById('brochure-btn').href = 'https://docs.google.com/forms/d/e/1FAIpQLSeSKB7B2Lvc7a577Nlz-rfI_l7yeyjWPbGz5FJZBDuNsEQEiQ/viewform';
+      document.getElementById("brochure-btn").href =
+        "https://docs.google.com/forms/d/e/1FAIpQLSeSKB7B2Lvc7a577Nlz-rfI_l7yeyjWPbGz5FJZBDuNsEQEiQ/viewform";
 
       // Render specifications
-      const specsContainer = document.getElementById('specs-container');
+      const specsContainer = document.getElementById("specs-container");
       const specsArray = Object.entries(product.specs);
-      let specsHTML = '';
-      
+      let specsHTML = "";
+
       for (let i = 0; i < specsArray.length; i += 2) {
         specsHTML += '<div class="spec-row">';
-        
+
         // First item
         if (specsArray[i]) {
           specsHTML += `
@@ -832,7 +952,7 @@
             </div>
           `;
         }
-        
+
         // Second item (if exists)
         if (specsArray[i + 1]) {
           specsHTML += `
@@ -842,61 +962,69 @@
             </div>
           `;
         }
-        
-        specsHTML += '</div>';
+
+        specsHTML += "</div>";
       }
-      
+
       specsContainer.innerHTML = specsHTML;
 
       // Render related products
-      const relatedProducts = brand === 'rajal' 
-        ? getRajalRelatedProducts(product.id, 4)
-        : getRelatedProducts(product.id, 4);
-      const relatedContainer = document.getElementById('related-products-container');
-      
-      relatedContainer.innerHTML = relatedProducts.map(relatedProduct => `
+      const relatedProducts =
+        brand === "rajal"
+          ? getRajalRelatedProducts(product.id, 4)
+          : getRelatedProducts(product.id, 4);
+      const relatedContainer = document.getElementById(
+        "related-products-container"
+      );
+
+      relatedContainer.innerHTML = relatedProducts
+        .map(
+          (relatedProduct) => `
         <div class="col-lg-3 col-md-6">
-          <div class="related-product-card">
-            <div class="related-product-image">
-              <img src="${relatedProduct.thumbnail}" alt="${relatedProduct.name}" loading="lazy">
+          <a href="product-detail.html?product=${relatedProduct.slug}&brand=${brand}" class="related-product-link" aria-label="View details for ${relatedProduct.name}">
+            <div class="related-product-card">
+              <div class="related-product-image">
+                <img src="${relatedProduct.thumbnail}" alt="${relatedProduct.name}" loading="lazy">
+              </div>
+              <div class="related-product-body">
+                <h5 class="related-product-title">${relatedProduct.name}</h5>
+                <span class="btn-view-related">View Details</span>
+              </div>
             </div>
-            <div class="related-product-body">
-              <h5 class="related-product-title">${relatedProduct.name}</h5>
-              <a href="product-detail.html?product=${relatedProduct.slug}&brand=${brand}" class="btn-view-related" aria-label="View details for ${relatedProduct.name}">
-                View Details
-              </a>
-            </div>
-          </div>
+          </a>
         </div>
-      `).join('');
+      `
+        )
+        .join("");
 
       // Add JSON-LD Schema
       const schema = {
         "@context": "https://schema.org/",
         "@type": "Product",
-        "name": product.name,
-        "image": product.thumbnail,
-        "description": `${product.name} - ${product.color}`,
-        "brand": {
+        name: product.name,
+        image: product.thumbnail,
+        description: `${product.name} - ${product.color}`,
+        brand: {
           "@type": "Brand",
-          "name": "Kamal Plastics"
+          name: "Kamal Plastics",
         },
-        "sku": product.hsn,
-        "color": product.color,
-        "offers": {
+        sku: product.hsn,
+        color: product.color,
+        offers: {
           "@type": "Offer",
-          "url": window.location.href,
-          "priceCurrency": "INR",
-          "price": product.mrp,
-          "availability": "https://schema.org/InStock",
-          "seller": {
+          url: window.location.href,
+          priceCurrency: "INR",
+          price: product.mrp,
+          availability: "https://schema.org/InStock",
+          seller: {
             "@type": "Organization",
-            "name": "Kamal Plastics"
-          }
-        }
+            name: "Kamal Plastics",
+          },
+        },
       };
 
-      document.getElementById('product-schema').textContent = JSON.stringify(schema);
+      document.getElementById("product-schema").textContent =
+        JSON.stringify(schema);
     </script>
 
     <!-- Template Javascript -->
@@ -904,14 +1032,14 @@
 
     <!-- Blur Loading Script -->
     <script>
-      document.addEventListener('DOMContentLoaded', function() {
-        const images = document.querySelectorAll('img');
-        images.forEach(img => {
+      document.addEventListener("DOMContentLoaded", function () {
+        const images = document.querySelectorAll("img");
+        images.forEach((img) => {
           if (img.complete) {
-            img.classList.add('loaded');
+            img.classList.add("loaded");
           } else {
-            img.addEventListener('load', function() {
-              this.classList.add('loaded');
+            img.addEventListener("load", function () {
+              this.classList.add("loaded");
             });
           }
         });
